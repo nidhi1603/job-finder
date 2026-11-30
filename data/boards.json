@@ -2743,12 +2743,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "aperiatechnologies",
-"name": "Aperia Technologies",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "appian",
 "name": "Appian",
 "tier": "newgrad"
@@ -6895,6 +6889,12 @@
 },
 {
 "ats": "icims",
+"token": "globalcareers-msci.icims.com",
+"name": "MSCI",
+"tier": "newgrad"
+},
+{
+"ats": "icims",
 "token": "graduate-roi-dawnmeats.icims.com",
 "name": "Dawn Meats",
 "tier": "newgrad"
@@ -7527,12 +7527,6 @@
 "ats": "lever",
 "token": "istaridigital.ai",
 "name": "Istari Digital",
-"tier": "newgrad"
-},
-{
-"ats": "lever",
-"token": "jamcity",
-"name": "Jam City",
 "tier": "newgrad"
 },
 {
@@ -10861,12 +10855,6 @@
 },
 {
 "ats": "workday",
-"token": "biotechne.wd5.myworkdayjobs.com|biotechne|Biotechne",
-"name": "Bio-Techne",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "bjswholesaleclub.wd1.myworkdayjobs.com|bjswholesaleclub|BJsCareers",
 "name": "BJ's Wholesale Club",
 "tier": "newgrad"
@@ -11019,12 +11007,6 @@
 "ats": "workday",
 "token": "brandeis.wd5.myworkdayjobs.com|brandeis|Jobs",
 "name": "Brandeis University",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "braunintertec.wd5.myworkdayjobs.com|braunintertec|brauninterteccareers",
-"name": "Braun Intertec ",
 "tier": "newgrad"
 },
 {
@@ -11217,12 +11199,6 @@
 "ats": "workday",
 "token": "canadiantirecorporation.wd3.myworkdayjobs.com|canadiantirecorporation|Enterprise_External_Careers_Site",
 "name": "Canadian Tire",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "candescent.wd501.myworkdayjobs.com|candescent|Hiring",
-"name": "Candescent",
 "tier": "newgrad"
 },
 {
@@ -11773,13 +11749,13 @@
 },
 {
 "ats": "workday",
-"token": "cvshealth.wd1.myworkdayjobs.com|cvshealth|CVS_Health_Careers",
+"token": "cvshealth.wd1.myworkdayjobs.com|cvshealth|cvs_health_careers",
 "name": "CVS Health",
 "tier": "newgrad"
 },
 {
 "ats": "workday",
-"token": "cvshealth.wd1.myworkdayjobs.com|cvshealth|cvs_health_careers",
+"token": "cvshealth.wd1.myworkdayjobs.com|cvshealth|CVS_Health_Careers",
 "name": "CVS Health",
 "tier": "newgrad"
 },
@@ -12464,7 +12440,7 @@
 {
 "ats": "workday",
 "token": "flextronics.wd1.myworkdayjobs.com|flextronics|Careers",
-"name": "Flex",
+"name": "Flextronics International",
 "tier": "newgrad"
 },
 {
@@ -12973,12 +12949,6 @@
 },
 {
 "ats": "workday",
-"token": "howard.wd1.myworkdayjobs.com|howard|HU",
-"name": "Howard University",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "hp.wd5.myworkdayjobs.com|hp|externalcareersite",
 "name": "Hewlett Packard (HP)",
 "tier": "newgrad"
@@ -13094,7 +13064,7 @@
 {
 "ats": "workday",
 "token": "icf.wd5.myworkdayjobs.com|icf|icfexternal_career_site",
-"name": "ICF International",
+"name": "ICF",
 "tier": "newgrad"
 },
 {
@@ -13275,12 +13245,6 @@
 "ats": "workday",
 "token": "ironmountain.wd5.myworkdayjobs.com|ironmountain|iron-mountain-jobs",
 "name": "Iron Mountain",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "irsc.wd5.myworkdayjobs.com|irsc|external",
-"name": "Indian River State College",
 "tier": "newgrad"
 },
 {
@@ -13587,12 +13551,6 @@
 "ats": "workday",
 "token": "kslaw.wd1.myworkdayjobs.com|kslaw|careers",
 "name": "King & Spalding",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "kumc.wd5.myworkdayjobs.com|kumc|kumc-jobs",
-"name": "University of Kansas Medical Center",
 "tier": "newgrad"
 },
 {
@@ -14289,12 +14247,6 @@
 "ats": "workday",
 "token": "munters.wd3.myworkdayjobs.com|munters|external_careers",
 "name": "Munters",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "musc.wd1.myworkdayjobs.com|musc|MUSC",
-"name": "Medical University of South Carolina",
 "tier": "newgrad"
 },
 {
@@ -16983,12 +16935,6 @@
 "ats": "workday",
 "token": "wvumedicine.wd1.myworkdayjobs.com|wvumedicine|WVUH",
 "name": "WVUMedicine",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "wwecorp.wd5.myworkdayjobs.com|wwecorp|tko",
-"name": "TKO Group Holdings, Inc",
 "tier": "newgrad"
 },
 {
@@ -25617,6 +25563,12 @@
 "ats": "greenhouse",
 "token": "aperiasolutions",
 "name": "Aperia",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "aperiatechnologies",
+"name": "Aperia Technologies",
 "tier": "broad"
 },
 {
@@ -53101,12 +53053,6 @@
 },
 {
 "ats": "icims",
-"token": "globalcareers-msci.icims.com",
-"name": "globalcareers-msci",
-"tier": "broad"
-},
-{
-"ats": "icims",
 "token": "globalcareers-pepsico.icims.com",
 "name": "globalcareers-pepsico",
 "tier": "broad"
@@ -67219,6 +67165,12 @@
 },
 {
 "ats": "workday",
+"token": "biotechne.wd5.myworkdayjobs.com|biotechne|Biotechne",
+"name": "Bio-Techne",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "biotechne.wd5.myworkdayjobs.com|biotechne|biotechne",
 "name": "biotechne",
 "tier": "broad"
@@ -67809,6 +67761,12 @@
 "ats": "workday",
 "token": "cancerresearchuk.wd3.myworkdayjobs.com|cancerresearchuk|External_Careers",
 "name": "cancerresearchuk",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "candescent.wd501.myworkdayjobs.com|candescent|Hiring",
+"name": "Candescent",
 "tier": "broad"
 },
 {
@@ -72937,6 +72895,12 @@
 },
 {
 "ats": "workday",
+"token": "howard.wd1.myworkdayjobs.com|howard|HU",
+"name": "Howard University",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "hp.wd5.myworkdayjobs.com|hp|ExternalCareerSite",
 "name": "hp",
 "tier": "broad"
@@ -75693,6 +75657,12 @@
 "ats": "workday",
 "token": "multco.wd1.myworkdayjobs.com|multco|Multco_Jobs",
 "name": "multco",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "musc.wd1.myworkdayjobs.com|musc|MUSC",
+"name": "Medical University of South Carolina",
 "tier": "broad"
 },
 {
@@ -83589,6 +83559,12 @@
 "ats": "workday",
 "token": "wwecorp.wd5.myworkdayjobs.com|wwecorp|TKO",
 "name": "wwecorp",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "wwecorp.wd5.myworkdayjobs.com|wwecorp|tko",
+"name": "TKO Group Holdings, Inc",
 "tier": "broad"
 },
 {
