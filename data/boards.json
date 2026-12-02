@@ -295,6 +295,12 @@
 },
 {
 "ats": "ashby",
+"token": "beamery",
+"name": "Beamery",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "bild-ai",
 "name": "Bild AI",
 "tier": "newgrad"
@@ -465,6 +471,12 @@
 "ats": "ashby",
 "token": "cobot",
 "name": "Collaborative Robotics",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "cocodelivery",
+"name": "Coco Robotics",
 "tier": "newgrad"
 },
 {
@@ -853,6 +865,12 @@
 },
 {
 "ats": "ashby",
+"token": "fullstory",
+"name": "FullStory",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "gearset",
 "name": "Gearset",
 "tier": "newgrad"
@@ -1209,6 +1227,12 @@
 "ats": "ashby",
 "token": "keplar",
 "name": "Keplar",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "kin",
+"name": "Kin Insurance",
 "tier": "newgrad"
 },
 {
@@ -2451,12 +2475,6 @@
 "ats": "ashby",
 "token": "whoop",
 "name": "Whoop",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
-"token": "within.ai",
-"name": "Within",
 "tier": "newgrad"
 },
 {
@@ -6835,6 +6853,12 @@
 },
 {
 "ats": "icims",
+"token": "eb-eidebailly.icims.com",
+"name": "Eide Bailly",
+"tier": "newgrad"
+},
+{
+"ats": "icims",
 "token": "element-ext-row.icims.com",
 "name": "Element Materials Technology",
 "tier": "newgrad"
@@ -6919,6 +6943,12 @@
 },
 {
 "ats": "icims",
+"token": "jobs-bylight.icims.com",
+"name": "By Light Professional IT Services",
+"tier": "newgrad"
+},
+{
+"ats": "icims",
 "token": "jobs-challp.icims.com",
 "name": "CHA Consulting",
 "tier": "newgrad"
@@ -6939,6 +6969,12 @@
 "ats": "icims",
 "token": "jobs-selectmedicalcorp.icims.com",
 "name": "Select Medical",
+"tier": "newgrad"
+},
+{
+"ats": "icims",
+"token": "jobs-vincir.icims.com",
+"name": "By Light Professional IT Services",
 "tier": "newgrad"
 },
 {
@@ -8331,6 +8367,12 @@
 "ats": "oraclecloud",
 "token": "edel.fa.us2.oraclecloud.com|CX_2001",
 "name": "Fortinet",
+"tier": "newgrad"
+},
+{
+"ats": "oraclecloud",
+"token": "edix.fa.us2.oraclecloud.com|CX_1",
+"name": "Corsair",
 "tier": "newgrad"
 },
 {
@@ -11731,6 +11773,12 @@
 },
 {
 "ats": "workday",
+"token": "csusystem.wd12.myworkdayjobs.com|csusystem|fortcollins_careers",
+"name": "Colorado State University",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "cubic.wd1.myworkdayjobs.com|cubic|cubic_global_careers",
 "name": "Cubic",
 "tier": "newgrad"
@@ -12543,6 +12591,12 @@
 "ats": "workday",
 "token": "freudenberg.wd3.myworkdayjobs.com|freudenberg|freudenberg-group",
 "name": "Freudenberg Group",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "frontiereconomics.wd3.myworkdayjobs.com|frontiereconomics|Frontier_Economics_Careers",
+"name": "Frontier Economics",
 "tier": "newgrad"
 },
 {
@@ -14707,6 +14761,12 @@
 },
 {
 "ats": "workday",
+"token": "oxy.wd5.myworkdayjobs.com|oxy|Corporate",
+"name": "Occidental Petroleum",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "pacificlife.wd1.myworkdayjobs.com|pacificlife|PacificLifeCareers",
 "name": "Pacific Life",
 "tier": "newgrad"
@@ -16153,6 +16213,12 @@
 },
 {
 "ats": "workday",
+"token": "transamerica.wd5.myworkdayjobs.com|transamerica|US",
+"name": "Transamerica",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "transperfect.wd5.myworkdayjobs.com|transperfect|transperfect",
 "name": "TransPerfect",
 "tier": "newgrad"
@@ -16533,6 +16599,12 @@
 "ats": "workday",
 "token": "veoliauki.wd3.myworkdayjobs.com|veoliauki|VESCareers",
 "name": "Veolia",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "veradigm.wd12.myworkdayjobs.com|veradigm|VR",
+"name": "Veradigm",
 "tier": "newgrad"
 },
 {
@@ -17947,12 +18019,6 @@
 },
 {
 "ats": "ashby",
-"token": "beamery",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "ashby",
 "token": "beamimpact",
 "name": "",
 "tier": "broad"
@@ -18530,12 +18596,6 @@
 {
 "ats": "ashby",
 "token": "cluely",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "ashby",
-"token": "cocodelivery",
 "name": "",
 "tier": "broad"
 },
@@ -20606,12 +20666,6 @@
 {
 "ats": "ashby",
 "token": "kayak",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "ashby",
-"token": "kin",
 "name": "",
 "tier": "broad"
 },
@@ -24297,6 +24351,12 @@
 "ats": "ashby",
 "token": "withdaydream",
 "name": "",
+"tier": "broad"
+},
+{
+"ats": "ashby",
+"token": "within.ai",
+"name": "Within",
 "tier": "broad"
 },
 {
@@ -53713,12 +53773,6 @@
 },
 {
 "ats": "icims",
-"token": "jobs-bylight.icims.com",
-"name": "jobs-bylight",
-"tier": "broad"
-},
-{
-"ats": "icims",
 "token": "jobs-bylighttechnologiesltd.icims.com",
 "name": "jobs-bylighttechnologiesltd",
 "tier": "broad"
@@ -57087,12 +57141,6 @@
 "ats": "oraclecloud",
 "token": "ediu.fa.em2.oraclecloud.com|CX_1013",
 "name": "ediu",
-"tier": "broad"
-},
-{
-"ats": "oraclecloud",
-"token": "edix.fa.us2.oraclecloud.com|CX_1",
-"name": "edix",
 "tier": "broad"
 },
 {
@@ -68979,12 +69027,6 @@
 "ats": "workday",
 "token": "csl.wd1.myworkdayjobs.com|csl|paradox_external",
 "name": "csl",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "csusystem.wd12.myworkdayjobs.com|csusystem|fortcollins_careers",
-"name": "csusystem",
 "tier": "broad"
 },
 {
@@ -81645,12 +81687,6 @@
 "ats": "workday",
 "token": "transamerica.wd5.myworkdayjobs.com|transamerica|AUK_JobSite",
 "name": "transamerica",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "transamerica.wd5.myworkdayjobs.com|transamerica|US",
-"name": "Transamerica",
 "tier": "broad"
 },
 {
