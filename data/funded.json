@@ -17,7 +17,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "0.security",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -308,7 +308,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Adalat AI",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -347,7 +347,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Adside.ai",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -499,7 +499,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Agent 37",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -544,7 +544,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Agent Relay",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -559,7 +559,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Ageospatial",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -622,7 +622,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Aikido Technologies",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -637,12 +637,21 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Ailit",
 "raised": "Y Combinator F26",
 "source": "yc",
 "website": "https://ailitrail.com/",
 "yc_slug": "ailit"
+},
+"aiqglobal": {
+"boards": [],
+"checked": "2026-12-03",
+"date": "2026-12-02",
+"name": "AIQ Global",
+"raised": "$8M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
 },
 "airwaytherapeutics": {
 "boards": [],
@@ -668,15 +677,6 @@
 "date": "2026-07-09",
 "name": "AKADEUM LIFE SCIENCES",
 "raised": "$2M raised (SEC Form D, Biotechnology)",
-"source": "sec",
-"website": ""
-},
-"akaritherapeutics": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "Akari Therapeutics",
-"raised": "$2M raised (SEC Form D, Other Health Care)",
 "source": "sec",
 "website": ""
 },
@@ -784,7 +784,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Alkera AI",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -936,7 +936,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Altair Health",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1089,7 +1089,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Ample Computer",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1211,7 +1211,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "antimattr",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1250,7 +1250,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Antropi Robotics",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1274,7 +1274,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "AnyAlpha",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1289,7 +1289,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Anywhere",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1388,7 +1388,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Applied Kinetics",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1520,7 +1520,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Archangel Health",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1535,7 +1535,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Archgen Labs",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1702,7 +1702,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Armorer Labs",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1804,7 +1804,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Asakana",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1828,7 +1828,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Ascenix",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1900,7 +1900,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Asim",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -1963,7 +1963,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Asterline",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -2135,7 +2135,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Aucert",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -2150,7 +2150,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Audora",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -2290,7 +2290,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Aviern",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -2320,7 +2320,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Avout",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -2368,7 +2368,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Axiomat",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -2401,7 +2401,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Axonnic",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -2476,7 +2476,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Bayworks",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -2503,15 +2503,6 @@
 "date": "2026-08-04",
 "name": "Bear Analytics",
 "raised": "$3M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
-},
-"beckleyclinicalpbc": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-02",
-"name": "Beckley Clinical, P.B.C.",
-"raised": "$7M raised (SEC Form D, Other Health Care)",
 "source": "sec",
 "website": ""
 },
@@ -2622,7 +2613,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "BioDelivera",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -2656,15 +2647,6 @@
 "source": "sec",
 "website": ""
 },
-"biolexistherapeutics": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "Biolexis Therapeutics",
-"raised": "$2M raised (SEC Form D, Biotechnology)",
-"source": "sec",
-"website": ""
-},
 "biolumic": {
 "boards": [],
 "checked": "2026-11-27",
@@ -2682,7 +2664,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Biomes",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -2772,7 +2754,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Blinka",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -2865,7 +2847,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Boat",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -2934,7 +2916,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Boxes.dev",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -3053,7 +3035,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "ByteAsk",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -3113,7 +3095,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Caladh",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -3317,7 +3299,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Capveon",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -3507,7 +3489,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Central Blue",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -3523,15 +3505,6 @@
 "source": "sec",
 "website": ""
 },
-"certovis": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-02",
-"name": "CERTOVIS",
-"raised": "$4M raised (SEC Form D, Computers)",
-"source": "sec",
-"website": ""
-},
 "cesara": {
 "boards": [
 [
@@ -3540,7 +3513,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Cesara",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -3564,12 +3537,12 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
-"name": "ChampionEffect Inc.",
+"date": "2026-12-03",
+"name": "ChampionEffect",
 "raised": "Y Combinator F26",
 "source": "yc",
 "website": "https://championeffect.com",
-"yc_slug": "championeffect-inc"
+"yc_slug": "championeffect"
 },
 "championhq": {
 "boards": [],
@@ -3577,15 +3550,6 @@
 "date": "2026-08-11",
 "name": "ChampionHQ",
 "raised": "$5M raised (SEC Form D, Business Services)",
-"source": "sec",
-"website": ""
-},
-"channelrobotics": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "CHANNEL ROBOTICS",
-"raised": "$5M raised (SEC Form D, Other Health Care)",
 "source": "sec",
 "website": ""
 },
@@ -3657,7 +3621,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "ChemPilot.ai",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -3831,7 +3795,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Clean",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -3947,7 +3911,7 @@
 ]
 ],
 "checked": "2026-11-30",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Clusy Inc.",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -4104,7 +4068,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Colony",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -4126,15 +4090,6 @@
 "date": "2026-09-03",
 "name": "Communion",
 "raised": "$9M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
-},
-"completerobot": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "Complete Robot",
-"raised": "$1M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
 },
@@ -4161,7 +4116,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Composal",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -4209,7 +4164,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Confetti",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -4272,7 +4227,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Contour",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -4440,7 +4395,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Covera",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -4503,6 +4458,15 @@
 "date": "2026-12-01",
 "name": "Crimson Rose",
 "raised": "$2M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
+"criticalairesearch": {
+"boards": [],
+"checked": "2026-12-03",
+"date": "2026-12-02",
+"name": "Critical AI Research",
+"raised": "$12M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
 },
@@ -4652,7 +4616,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Cyclon",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -4787,7 +4751,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "DataNode",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -4883,7 +4847,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Decent",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -4951,7 +4915,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "DeepMark",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -5056,7 +5020,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Deploy",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -5129,20 +5093,6 @@
 "date": "2026-08-19",
 "name": "DexMat",
 "raised": "$1M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
-},
-"dexterity": {
-"boards": [
-[
-"lever",
-"dexterity"
-]
-],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "Dexterity",
-"raised": "$5M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
 },
@@ -5382,7 +5332,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Dreamscale Labs",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -5415,7 +5365,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Dualizer",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -5499,7 +5449,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Dydema",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -5858,7 +5808,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Elimentary",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -5888,7 +5838,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Elithia",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -5956,6 +5906,15 @@
 "date": "2026-08-31",
 "name": "Eminence Grey",
 "raised": "$24M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
+"empathyhealthtechnologies": {
+"boards": [],
+"checked": "2026-12-03",
+"date": "2026-12-02",
+"name": "Empathy Health Technologies",
+"raised": "$2M raised (SEC Form D, Other Health Care)",
 "source": "sec",
 "website": ""
 },
@@ -6048,15 +6007,6 @@
 "source": "sec",
 "website": ""
 },
-"entactbio": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "Entact Bio",
-"raised": "$10M raised (SEC Form D, Biotechnology)",
-"source": "sec",
-"website": ""
-},
 "enterotrack": {
 "boards": [],
 "checked": "2026-11-27",
@@ -6110,7 +6060,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Epsilab",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -6123,6 +6073,20 @@
 "date": "2026-09-15",
 "name": "EQHO",
 "raised": "$1M raised (SEC Form D, Computers)",
+"source": "sec",
+"website": ""
+},
+"eradrive": {
+"boards": [
+[
+"ashby",
+"eradrive"
+]
+],
+"checked": "2026-12-03",
+"date": "2026-12-02",
+"name": "EraDrive",
+"raised": "$19M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
 },
@@ -6158,7 +6122,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "ernd",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -6247,7 +6211,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Evardi",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -6271,7 +6235,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "EveryApp",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -6304,7 +6268,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Evident Machines",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -6569,7 +6533,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Faraday",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -6739,7 +6703,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "FlashDrive",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -6781,7 +6745,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Fleety",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -6812,6 +6776,15 @@
 "date": "2026-08-12",
 "name": "Flightcast",
 "raised": "$2M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
+"flintsparktherapeutics": {
+"boards": [],
+"checked": "2026-12-03",
+"date": "2026-12-02",
+"name": "Flintspark Therapeutics",
+"raised": "$15M raised (SEC Form D, Other Health Care)",
 "source": "sec",
 "website": ""
 },
@@ -6976,7 +6949,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Foreshadow Industries",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -7009,7 +6982,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Forward",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -7120,7 +7093,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Frontrunner",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -7223,15 +7196,6 @@
 "source": "sec",
 "website": ""
 },
-"galaxydiagnostics": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "Galaxy Diagnostics",
-"raised": "$3M raised (SEC Form D, Biotechnology)",
-"source": "sec",
-"website": ""
-},
 "galvanizetherapeutics": {
 "boards": [],
 "checked": "2026-11-27",
@@ -7282,7 +7246,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "GatherHQ",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -7551,6 +7515,15 @@
 "source": "sec",
 "website": ""
 },
+"goalsfinance": {
+"boards": [],
+"checked": "2026-12-03",
+"date": "2026-12-02",
+"name": "Goals Finance",
+"raised": "$4M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
 "godpack": {
 "boards": [
 [
@@ -7559,7 +7532,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Godpack",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -7587,15 +7560,6 @@
 "date": "2026-06-05",
 "name": "Golden Analytics",
 "raised": "$22M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
-},
-"goldenrodtherapeutics": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "Goldenrod Therapeutics",
-"raised": "$3M raised (SEC Form D, Biotechnology)",
 "source": "sec",
 "website": ""
 },
@@ -7648,7 +7612,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Gradon",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -7663,7 +7627,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Graphide",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -7735,7 +7699,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "GrayPass",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -7800,7 +7764,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Grep AI",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -7956,7 +7920,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "HABU",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -8198,7 +8162,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Helios Intelligence",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -8213,7 +8177,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Hemlock",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -8252,7 +8216,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Hesper AI",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -8331,6 +8295,15 @@
 "source": "sec",
 "website": ""
 },
+"hightechlending": {
+"boards": [],
+"checked": "2026-12-03",
+"date": "2026-12-02",
+"name": "HighTechLending",
+"raised": "$1M raised (SEC Form D, Other Banking and Financial Services)",
+"source": "sec",
+"website": ""
+},
 "hillstar": {
 "boards": [
 [
@@ -8339,7 +8312,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "HillStar",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -8378,7 +8351,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "HIRO Industries",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -8441,7 +8414,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Hopper",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -8504,7 +8477,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Hue",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -8528,7 +8501,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Hundred",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -8576,7 +8549,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "HyperBench",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -8615,15 +8588,6 @@
 "source": "yc",
 "website": "https://hyperprobe.co",
 "yc_slug": "hyperprobe"
-},
-"i3specialty": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "i3 Specialty",
-"raised": "$1M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
 },
 "iambictherapeutics": {
 "boards": [
@@ -8674,7 +8638,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Ignition Benefits",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -8866,7 +8830,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Index Law",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -8932,7 +8896,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Inflection Space Systems",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -9169,7 +9133,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Invertix",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -9262,7 +9226,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "isoquant",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -9382,7 +9346,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Kairos Health",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -9397,7 +9361,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Kairox Systems",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -9448,7 +9412,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Kanopy",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -9526,7 +9490,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Keres",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -9646,7 +9610,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Kiwi",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -9822,7 +9786,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Lantern AI",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -9837,7 +9801,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Lark",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -9852,7 +9816,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Latent",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -9989,7 +9953,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Letter",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -10097,7 +10061,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Limnion",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -10229,7 +10193,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Liquid Energy",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -10424,15 +10388,6 @@
 "source": "sec",
 "website": ""
 },
-"lspedia": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "LSPedia",
-"raised": "$30M raised (SEC Form D, Computers)",
-"source": "sec",
-"website": ""
-},
 "lucaiq": {
 "boards": [
 [
@@ -10489,7 +10444,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Luminary",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -10564,7 +10519,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Lux Foods",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -10606,7 +10561,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Lyon",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -10828,7 +10783,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Mantle Machines",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -10915,7 +10870,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Maritime",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -10991,21 +10946,21 @@
 "source": "sec",
 "website": ""
 },
-"maykr": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-02",
-"name": "Maykr",
-"raised": "$1M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
-},
 "mcards": {
 "boards": [],
 "checked": "2026-11-27",
 "date": "2026-06-23",
 "name": "mCards",
 "raised": "$11M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
+"medaica": {
+"boards": [],
+"checked": "2026-12-03",
+"date": "2026-12-02",
+"name": "Medaica",
+"raised": "$3M raised (SEC Form D, Other Health Care)",
 "source": "sec",
 "website": ""
 },
@@ -11035,7 +10990,7 @@
 ]
 ],
 "checked": "2026-12-01",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Melso",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -11050,7 +11005,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Melty",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -11181,7 +11136,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Metalcraft",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -11211,7 +11166,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Micora",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -11319,7 +11274,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Mirrors",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -11361,7 +11316,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Mnemonic Labs",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -11452,6 +11407,21 @@
 "raised": "$15M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
+},
+"mogura": {
+"boards": [
+[
+"ycjobs",
+"mogura"
+]
+],
+"checked": "2026-12-03",
+"date": "2026-12-03",
+"name": "Mogura",
+"raised": "Y Combinator F26",
+"source": "yc",
+"website": "https://mogura.ai/",
+"yc_slug": "mogura"
 },
 "molagri": {
 "boards": [
@@ -11628,7 +11598,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Munito AI",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -11739,7 +11709,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Native",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -11814,7 +11784,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Neomatter",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12029,7 +11999,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Nines",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12094,7 +12064,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Nodus Compute",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12288,6 +12258,21 @@
 "source": "sec",
 "website": ""
 },
+"nutationresearch": {
+"boards": [
+[
+"ycjobs",
+"nutation-research"
+]
+],
+"checked": "2026-12-03",
+"date": "2026-12-03",
+"name": "Nutation Research",
+"raised": "Y Combinator F26",
+"source": "yc",
+"website": "https://www.nutationresearch.com/",
+"yc_slug": "nutation-research"
+},
 "nuumrobotics": {
 "boards": [
 [
@@ -12296,7 +12281,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Nuum Robotics",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -12320,7 +12305,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Oasive",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12335,7 +12320,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Obia",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12350,7 +12335,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "ObsessionDB",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12420,7 +12405,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Odin Robotics",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12617,7 +12602,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Open Actuation",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12632,7 +12617,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "OpenCrawl",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12647,7 +12632,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "OpenHack",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12662,7 +12647,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "OpenLake Technologies",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12692,7 +12677,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "OpenScaffold",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12752,7 +12737,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "OpEra",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12806,15 +12791,6 @@
 "source": "sec",
 "website": ""
 },
-"optimeoslifesciences": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "Optimeos Life Sciences",
-"raised": "$1M raised (SEC Form D, Biotechnology)",
-"source": "sec",
-"website": ""
-},
 "opynhealth": {
 "boards": [],
 "checked": "2026-11-27",
@@ -12841,7 +12817,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Orca Aerospace",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12898,7 +12874,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Ordo Labs",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12922,7 +12898,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Organizely",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -12946,7 +12922,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Orgo",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -13000,7 +12976,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "ORO AI",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -13089,7 +13065,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Outworld Labs",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -13236,15 +13212,6 @@
 "source": "sec",
 "website": ""
 },
-"palomalearning": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "Paloma Learning",
-"raised": "$9M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
-},
 "panacea": {
 "boards": [
 [
@@ -13301,7 +13268,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Papaya",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -13394,7 +13361,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Particularity",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -13548,15 +13515,6 @@
 "website": "https://peer-freight.com",
 "yc_slug": "peer"
 },
-"peerwisemedical": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-02",
-"name": "Peerwise Medical",
-"raised": "$5M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
-},
 "penelopehealth": {
 "boards": [],
 "checked": "2026-11-27",
@@ -13636,7 +13594,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Perceptual Labs",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -13675,7 +13633,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Perit.AI",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -13750,7 +13708,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Petrichor",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -13783,7 +13741,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Phone Harness",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -13908,7 +13866,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Plek AI",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -13938,7 +13896,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Ploid",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -13953,7 +13911,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Plover Labs",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -14020,6 +13978,21 @@
 "website": "https://talentpluto.com",
 "yc_slug": "talentpluto"
 },
+"plyxl": {
+"boards": [
+[
+"ycjobs",
+"plyxl"
+]
+],
+"checked": "2026-12-03",
+"date": "2026-12-03",
+"name": "Plyxl",
+"raised": "Y Combinator W27",
+"source": "yc",
+"website": "https://plyxl.com/",
+"yc_slug": "plyxl"
+},
 "poastertechnologies": {
 "boards": [],
 "checked": "2026-11-27",
@@ -14055,7 +14028,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Polemos Industries",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -14079,7 +14052,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Pomerado",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -14190,7 +14163,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Praxis",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -14265,7 +14238,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Preload",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -14346,7 +14319,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Primordiant",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -14545,12 +14518,27 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Proto",
 "raised": "Y Combinator F26",
 "source": "yc",
 "website": "https://www.prototypes.fun/",
 "yc_slug": "proto"
+},
+"protoflowai": {
+"boards": [
+[
+"ycjobs",
+"protoflow-ai"
+]
+],
+"checked": "2026-12-03",
+"date": "2026-12-03",
+"name": "ProtoFlow AI",
+"raised": "Y Combinator W27",
+"source": "yc",
+"website": "https://www.protoflow.ai/",
+"yc_slug": "protoflow-ai"
 },
 "provenmetal": {
 "boards": [
@@ -14817,7 +14805,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Quippy",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -14832,7 +14820,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Quivly AI",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15030,7 +15018,7 @@
 ]
 ],
 "checked": "2026-12-01",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Raven",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15138,7 +15126,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Reconero",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15162,7 +15150,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Redoubt Insurance",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15219,7 +15207,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Reific",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15276,7 +15264,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Render",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -15321,7 +15309,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Repovive",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15354,7 +15342,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Resin Technologies",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15429,7 +15417,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Rezora IO",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15453,7 +15441,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Rhem Labs",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15605,7 +15593,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "River",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15668,7 +15656,7 @@
 ]
 ],
 "checked": "2026-11-30",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Roma",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15698,7 +15686,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Rook Space",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -15722,12 +15710,27 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Routant",
 "raised": "Y Combinator F26",
 "source": "yc",
 "website": "https://routant.ai/",
 "yc_slug": "routant"
+},
+"routerplus": {
+"boards": [
+[
+"ycjobs",
+"routerplus"
+]
+],
+"checked": "2026-12-03",
+"date": "2026-12-03",
+"name": "RouterPlus",
+"raised": "Y Combinator F26",
+"source": "yc",
+"website": "https://routerplus.com",
+"yc_slug": "routerplus"
 },
 "rowglobal": {
 "boards": [],
@@ -15770,7 +15773,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Runtime",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15794,7 +15797,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Rystic",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -15827,7 +15830,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Saccade",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16078,7 +16081,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "SE3 Labs",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16147,7 +16150,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Sentient OS",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16239,7 +16242,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Shepherd Robotics",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16299,7 +16302,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Shire Intelligence",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16399,7 +16402,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Silica",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16438,7 +16441,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Simantic",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16471,7 +16474,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Simulithic",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16495,7 +16498,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Sinter",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16510,21 +16513,12 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Sintropix",
 "raised": "Y Combinator F26",
 "source": "yc",
 "website": "https://sintropix.com/",
 "yc_slug": "sintropix"
-},
-"sitepulseai": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-03",
-"name": "SitePulse AI",
-"raised": "$1M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
 },
 "sitetechnologies": {
 "boards": [],
@@ -16660,7 +16654,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Sona8",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16741,7 +16735,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Spacesheep",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16849,7 +16843,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Spine",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16888,7 +16882,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Stacktrace",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -16990,7 +16984,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "STASIS",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17097,7 +17091,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Streamline Systems",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17246,7 +17240,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Summer Engine",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17353,7 +17347,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Super Powers Mobility (SPM)",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17368,7 +17362,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Superserve",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17407,7 +17401,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Sutrix",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17514,7 +17508,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Synara",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17553,7 +17547,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Taan.ai",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17643,7 +17637,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Talos",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17784,7 +17778,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Telamont",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17910,7 +17904,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Terse",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17952,7 +17946,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "The Agentic Data Co.",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -17967,7 +17961,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Theo",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -18000,7 +17994,7 @@
 ]
 ],
 "checked": "2026-11-28",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Theseus Robotics",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -18015,7 +18009,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "The Subvocal Company",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -18039,6 +18033,21 @@
 "raised": "$19M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
+},
+"thomas": {
+"boards": [
+[
+"ycjobs",
+"thomas"
+]
+],
+"checked": "2026-12-03",
+"date": "2026-06-15",
+"name": "Thomas",
+"raised": "Y Combinator X26",
+"source": "yc",
+"website": "https://madebythomas.ai",
+"yc_slug": "thomas"
 },
 "threatlocker": {
 "boards": [],
@@ -18093,7 +18102,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Tilion",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -18108,7 +18117,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Tilo",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -18216,7 +18225,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Topos",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -18394,6 +18403,15 @@
 "source": "sec",
 "website": ""
 },
+"traversalhealth": {
+"boards": [],
+"checked": "2026-12-03",
+"date": "2026-12-02",
+"name": "Traversal Health",
+"raised": "$37M raised (SEC Form D, Other Health Care)",
+"source": "sec",
+"website": ""
+},
 "traxyl": {
 "boards": [],
 "checked": "2026-11-27",
@@ -18444,7 +18462,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Trepo",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -18525,7 +18543,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "TrueMile",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -18615,7 +18633,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "twentyfour26",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -18756,15 +18774,6 @@
 "source": "sec",
 "website": ""
 },
-"uniformbio": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-02",
-"name": "Uniform Bio",
-"raised": "$2M raised (SEC Form D, Biotechnology)",
-"source": "sec",
-"website": ""
-},
 "unitiai": {
 "boards": [],
 "checked": "2026-11-27",
@@ -18831,6 +18840,15 @@
 "date": "2026-08-03",
 "name": "Unspun",
 "raised": "$14M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
+"upstageai": {
+"boards": [],
+"checked": "2026-12-03",
+"date": "2026-12-02",
+"name": "Upstage AI",
+"raised": "$2M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
 },
@@ -18902,7 +18920,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "UXDuck",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -18977,7 +18995,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Veeza AI",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -19039,7 +19057,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Verdun",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -19096,7 +19114,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Verno",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -19120,7 +19138,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Versine",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -19192,7 +19210,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Vexo",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -19207,7 +19225,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Vibe Robotics",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -19344,7 +19362,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Volaren",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -19383,7 +19401,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Vorelios",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -19398,7 +19416,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Vorflux",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -19431,7 +19449,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Voyager",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -19464,7 +19482,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Vyra",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -19778,7 +19796,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Workers IO",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -19865,7 +19883,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Xulux",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -19880,7 +19898,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-01",
+"date": "2026-12-03",
 "name": "Yam",
 "raised": "Y Combinator F26",
 "source": "yc",
@@ -20075,7 +20093,7 @@
 }
 },
 "meta": {
-"sec_last": "2026-12-01",
-"updated": "2026-12-01"
+"sec_last": "2026-12-03",
+"updated": "2026-12-03"
 }
 }
