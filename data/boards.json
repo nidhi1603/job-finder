@@ -1663,6 +1663,12 @@
 },
 {
 "ats": "ashby",
+"token": "ollama",
+"name": "Ollama",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "Ontic",
 "name": "Ontic",
 "tier": "newgrad"
@@ -2665,6 +2671,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "air",
+"name": "Air",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "airtable",
 "name": "Airtable",
 "tier": "newgrad"
@@ -2781,12 +2793,6 @@
 "ats": "greenhouse",
 "token": "apptronik",
 "name": "Apptronik",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "aquaticcapitalmanagement",
-"name": "Aquatic Capital Management",
 "tier": "newgrad"
 },
 {
@@ -3961,6 +3967,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "hyannisportresearch",
+"name": "HPR (Hyannis Port Research)",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "i360technologiesinc",
 "name": "i360technologies",
 "tier": "newgrad"
@@ -4993,12 +5005,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "sigmacomputing",
-"name": "Sigma Computing",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "silvus",
 "name": "Silvus Technologies",
 "tier": "newgrad"
@@ -5090,6 +5096,12 @@
 {
 "ats": "greenhouse",
 "token": "spacex",
+"name": "SpaceX",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
+"token": "spacexglobal",
 "name": "SpaceX",
 "tier": "newgrad"
 },
@@ -7999,12 +8011,6 @@
 },
 {
 "ats": "lever",
-"token": "sqaservices",
-"name": "SQA Services",
-"tier": "newgrad"
-},
-{
-"ats": "lever",
 "token": "standtogether",
 "name": "Stand Together",
 "tier": "newgrad"
@@ -9573,6 +9579,12 @@
 "ats": "workable",
 "token": "matternet",
 "name": "Matternet",
+"tier": "newgrad"
+},
+{
+"ats": "workable",
+"token": "monarch-quantum",
+"name": "Monarch Quantum",
 "tier": "newgrad"
 },
 {
@@ -12295,12 +12307,6 @@
 },
 {
 "ats": "workday",
-"token": "evercommerce.wd1.myworkdayjobs.com|evercommerce|evercommerce_careers",
-"name": "EverCommerce",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "everestre.wd5.myworkdayjobs.com|everestre|careers",
 "name": "Everest",
 "tier": "newgrad"
@@ -14737,6 +14743,12 @@
 },
 {
 "ats": "workday",
+"token": "outfrontmedia.wd1.myworkdayjobs.com|outfrontmedia|outfrontmedia",
+"name": "OUTFRONT Media",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "ovative.wd12.myworkdayjobs.com|ovative|ovative",
 "name": "Ovative",
 "tier": "newgrad"
@@ -14787,6 +14799,12 @@
 "ats": "workday",
 "token": "paloaltonetworks.wd5.myworkdayjobs.com|paloaltonetworks|panwexternalcareers",
 "name": "Palo Alto Networks",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "panduit.wd1.myworkdayjobs.com|panduit|international",
+"name": "Panduit",
 "tier": "newgrad"
 },
 {
@@ -15159,6 +15177,12 @@
 "ats": "workday",
 "token": "rbs.wd3.myworkdayjobs.com|rbs|rbs",
 "name": "NatWest Group",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "rch.wd108.myworkdayjobs.com|rch|Careers",
+"name": "Rady Children's Health",
 "tier": "newgrad"
 },
 {
@@ -21601,12 +21625,6 @@
 },
 {
 "ats": "ashby",
-"token": "ollama",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "ashby",
 "token": "omnea",
 "name": "",
 "tier": "broad"
@@ -25051,12 +25069,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "air",
-"name": "Air",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
 "token": "airbnb",
 "name": "Airbnb",
 "tier": "broad"
@@ -25773,6 +25785,12 @@
 "ats": "greenhouse",
 "token": "aqtechnologypartners",
 "name": "AQ Technology Partners",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "aquaticcapitalmanagement",
+"name": "Aquatic Capital Management",
 "tier": "broad"
 },
 {
@@ -32713,12 +32731,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "hyannisportresearch",
-"name": "HPR",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
 "token": "hydritechemicalco",
 "name": "Hydrite",
 "tier": "broad"
@@ -39517,6 +39529,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "sigmacomputing",
+"name": "Sigma Computing",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "sigmoid",
 "name": "Sigmoid",
 "tier": "broad"
@@ -39969,12 +39987,6 @@
 "ats": "greenhouse",
 "token": "southtexasspinehospital",
 "name": "South Texas Spine Hospital",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
-"token": "spacexglobal",
-"name": "SpaceX_Global",
 "tier": "broad"
 },
 {
@@ -70323,6 +70335,12 @@
 "ats": "workday",
 "token": "evercommerce.wd1.myworkdayjobs.com|evercommerce|EverCommerce_Careers",
 "name": "evercommerce",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "evercommerce.wd1.myworkdayjobs.com|evercommerce|evercommerce_careers",
+"name": "EverCommerce",
 "tier": "broad"
 },
 {
