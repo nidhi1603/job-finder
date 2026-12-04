@@ -745,6 +745,12 @@
 },
 {
 "ats": "ashby",
+"token": "etched",
+"name": "Etched",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "extropic",
 "name": "Extropic",
 "tier": "newgrad"
@@ -3487,12 +3493,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "dv01",
-"name": "dv01",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "dvtrading",
 "name": "DV Trading",
 "tier": "newgrad"
@@ -5173,6 +5173,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "successacademycharterschool",
+"name": "Success Academy Charter School",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "summitpartnerslp",
 "name": "Summit Partners",
 "tier": "newgrad"
@@ -5853,12 +5859,6 @@
 "ats": "icims",
 "token": "careers-cecinc.icims.com",
 "name": "Civil & Environmental Consultants",
-"tier": "newgrad"
-},
-{
-"ats": "icims",
-"token": "careers-centricbrands.icims.com",
-"name": "Centric Brands",
 "tier": "newgrad"
 },
 {
@@ -6561,6 +6561,12 @@
 "ats": "icims",
 "token": "careers-rsandh.icims.com",
 "name": "RS&H",
+"tier": "newgrad"
+},
+{
+"ats": "icims",
+"token": "careers-rssb.icims.com",
+"name": "Rail Safety and Standards Board",
 "tier": "newgrad"
 },
 {
@@ -9129,6 +9135,12 @@
 "ats": "oraclecloud",
 "token": "hdow.fa.us6.oraclecloud.com|CX_1003",
 "name": "Cantor Fitzgerald",
+"tier": "newgrad"
+},
+{
+"ats": "oraclecloud",
+"token": "hdox.fa.us6.oraclecloud.com|CX_1",
+"name": "Quest Diagnostics",
 "tier": "newgrad"
 },
 {
@@ -12463,12 +12475,6 @@
 },
 {
 "ats": "workday",
-"token": "firstam.wd1.myworkdayjobs.com|firstam|firstamericancareers",
-"name": "First American",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "firstquantum.wd3.myworkdayjobs.com|firstquantum|First_Quantum_Careers",
 "name": "First Quantum Minerals",
 "tier": "newgrad"
@@ -12585,6 +12591,12 @@
 "ats": "workday",
 "token": "freddiemac.wd5.myworkdayjobs.com|freddiemac|External",
 "name": "Freddie Mac",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "freight.wd108.myworkdayjobs.com|freight|FXF_External_Career_Site",
+"name": "FedEx Freight",
 "tier": "newgrad"
 },
 {
@@ -12823,6 +12835,12 @@
 },
 {
 "ats": "workday",
+"token": "groundswell.wd12.myworkdayjobs.com|groundswell|groundswell",
+"name": "Groundswell",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "gsk.wd5.myworkdayjobs.com|gsk|GSKCareers",
 "name": "GSK",
 "tier": "newgrad"
@@ -12962,7 +12980,7 @@
 {
 "ats": "workday",
 "token": "hitachi.wd1.myworkdayjobs.com|hitachi|hitachi",
-"name": "Hitachi Energy",
+"name": "Hitachi",
 "tier": "newgrad"
 },
 {
@@ -13411,12 +13429,6 @@
 },
 {
 "ats": "workday",
-"token": "jcrew.wd1.myworkdayjobs.com|jcrew|madewellcareers",
-"name": "Madewell",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "jcrew.wd1.myworkdayjobs.com|jcrew|MadewellCareers",
 "name": "J.Crew",
 "tier": "newgrad"
@@ -13467,12 +13479,6 @@
 "ats": "workday",
 "token": "jlp.wd3.myworkdayjobs.com|jlp|JLPjobs_careers",
 "name": "John Lewis Partnership",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "jmfamily.wd1.myworkdayjobs.com|jmfamily|jmfamily_external",
-"name": "JM Family",
 "tier": "newgrad"
 },
 {
@@ -14485,6 +14491,12 @@
 },
 {
 "ats": "workday",
+"token": "nike.wd1.myworkdayjobs.com|nike|nke",
+"name": "Nike",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "nisource.wd1.myworkdayjobs.com|nisource|NiSource",
 "name": "NiSource",
 "tier": "newgrad"
@@ -14823,6 +14835,12 @@
 "ats": "workday",
 "token": "patientfirst.wd5.myworkdayjobs.com|patientfirst|patientfirst",
 "name": "Patient First",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "paypal.wd1.myworkdayjobs.com|paypal|jobs",
+"name": "PayPal",
 "tier": "newgrad"
 },
 {
@@ -19436,12 +19454,6 @@
 {
 "ats": "ashby",
 "token": "espa",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "ashby",
-"token": "etched",
 "name": "",
 "tier": "broad"
 },
@@ -29877,6 +29889,12 @@
 "ats": "greenhouse",
 "token": "duolingo",
 "name": "Duolingo",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "dv01",
+"name": "dv01",
 "tier": "broad"
 },
 {
@@ -40465,12 +40483,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "successacademycharterschool",
-"name": "Success Academy Charter Schools",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
 "token": "sudstop",
 "name": "Sud Stop Car Wash",
 "tier": "broad"
@@ -45505,6 +45517,12 @@
 },
 {
 "ats": "icims",
+"token": "careers-centricbrands.icims.com",
+"name": "Centric Brands",
+"tier": "broad"
+},
+{
+"ats": "icims",
 "token": "careers-centricbrandsasia.icims.com",
 "name": "careers-centricbrandsasia",
 "tier": "broad"
@@ -49713,12 +49731,6 @@
 "ats": "icims",
 "token": "careers-rrsc.icims.com",
 "name": "careers-rrsc",
-"tier": "broad"
-},
-{
-"ats": "icims",
-"token": "careers-rssb.icims.com",
-"name": "careers-rssb",
 "tier": "broad"
 },
 {
@@ -63451,12 +63463,6 @@
 },
 {
 "ats": "oraclecloud",
-"token": "hdox.fa.us6.oraclecloud.com|CX_1",
-"name": "hdox",
-"tier": "broad"
-},
-{
-"ats": "oraclecloud",
 "token": "hdpc.fa.us2.oraclecloud.com|CampusHiring",
 "name": "hdpc",
 "tier": "broad"
@@ -70837,6 +70843,12 @@
 },
 {
 "ats": "workday",
+"token": "firstam.wd1.myworkdayjobs.com|firstam|firstamericancareers",
+"name": "First American",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "firstam.wd1.myworkdayjobs.com|firstam|wdcareers",
 "name": "firstam",
 "tier": "broad"
@@ -72171,12 +72183,6 @@
 "ats": "workday",
 "token": "griffithfoods.wd12.myworkdayjobs.com|griffithfoods|External",
 "name": "griffithfoods",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "groundswell.wd12.myworkdayjobs.com|groundswell|groundswell",
-"name": "groundswell",
 "tier": "broad"
 },
 {
@@ -73725,6 +73731,12 @@
 "ats": "workday",
 "token": "jmfamily.wd1.myworkdayjobs.com|jmfamily|JMFamily_External",
 "name": "jmfamily",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "jmfamily.wd1.myworkdayjobs.com|jmfamily|jmfamily_external",
+"name": "JM Family",
 "tier": "broad"
 },
 {
@@ -76225,12 +76237,6 @@
 },
 {
 "ats": "workday",
-"token": "nike.wd1.myworkdayjobs.com|nike|nke",
-"name": "nike",
-"tier": "broad"
-},
-{
-"ats": "workday",
 "token": "nilfisk.wd3.myworkdayjobs.com|nilfisk|Nilfisk",
 "name": "nilfisk",
 "tier": "broad"
@@ -77319,12 +77325,6 @@
 "ats": "workday",
 "token": "pax8inc.wd12.myworkdayjobs.com|pax8inc|pax8careers",
 "name": "pax8inc",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "paypal.wd1.myworkdayjobs.com|paypal|jobs",
-"name": "paypal",
 "tier": "broad"
 },
 {
