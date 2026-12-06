@@ -853,12 +853,6 @@
 },
 {
 "ats": "ashby",
-"token": "foxglove",
-"name": "Foxglove",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
 "token": "frec",
 "name": "Frec Markets, Inc.",
 "tier": "newgrad"
@@ -3709,12 +3703,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "forbes",
-"name": "Forbes",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "fosphamarketing",
 "name": "Fospha",
 "tier": "newgrad"
@@ -4683,12 +4671,6 @@
 "ats": "greenhouse",
 "token": "perpay",
 "name": "Perpay",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "perryellisinternational",
-"name": "Perry Ellis International",
 "tier": "newgrad"
 },
 {
@@ -13543,14 +13525,14 @@
 },
 {
 "ats": "workday",
-"token": "kla.wd1.myworkdayjobs.com|kla|AnnArbor",
-"name": "KLA",
+"token": "kla.wd1.myworkdayjobs.com|kla|annarbor",
+"name": "KLA Corporation",
 "tier": "newgrad"
 },
 {
 "ats": "workday",
-"token": "kla.wd1.myworkdayjobs.com|kla|annarbor",
-"name": "KLA Corporation",
+"token": "kla.wd1.myworkdayjobs.com|kla|AnnArbor",
+"name": "KLA",
 "tier": "newgrad"
 },
 {
@@ -13627,13 +13609,13 @@
 },
 {
 "ats": "workday",
-"token": "leidos.wd5.myworkdayjobs.com|leidos|External",
+"token": "leidos.wd5.myworkdayjobs.com|leidos|external",
 "name": "Leidos",
 "tier": "newgrad"
 },
 {
 "ats": "workday",
-"token": "leidos.wd5.myworkdayjobs.com|leidos|external",
+"token": "leidos.wd5.myworkdayjobs.com|leidos|External",
 "name": "Leidos",
 "tier": "newgrad"
 },
@@ -15465,12 +15447,6 @@
 "ats": "workday",
 "token": "sandvik.wd3.myworkdayjobs.com|sandvik|sandvik-jobs",
 "name": "Sandvik",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "sanford.wd5.myworkdayjobs.com|sanford|sanfordhealth",
-"name": "Sanford Health",
 "tier": "newgrad"
 },
 {
@@ -19755,6 +19731,12 @@
 "ats": "ashby",
 "token": "foxelligroup",
 "name": "",
+"tier": "broad"
+},
+{
+"ats": "ashby",
+"token": "foxglove",
+"name": "Foxglove",
 "tier": "broad"
 },
 {
@@ -31273,6 +31255,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "forbes",
+"name": "Forbes",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "forcetherapeutics",
 "name": "Force Therapeutics",
 "tier": "broad"
@@ -37275,6 +37263,12 @@
 "ats": "greenhouse",
 "token": "perionnetworkltd",
 "name": "Perion Network Ltd",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "perryellisinternational",
+"name": "Perry Ellis International",
 "tier": "broad"
 },
 {
@@ -79509,6 +79503,12 @@
 "ats": "workday",
 "token": "sanford.wd5.myworkdayjobs.com|sanford|SanfordHealth",
 "name": "sanford",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "sanford.wd5.myworkdayjobs.com|sanford|sanfordhealth",
+"name": "Sanford Health",
 "tier": "broad"
 },
 {
