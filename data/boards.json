@@ -271,6 +271,12 @@
 },
 {
 "ats": "ashby",
+"token": "baba",
+"name": "Baba",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "backbone",
 "name": "Backbone Systems",
 "tier": "newgrad"
@@ -1417,6 +1423,12 @@
 },
 {
 "ats": "ashby",
+"token": "machinacognita",
+"name": "Machina Cognita Technologies",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "madhive",
 "name": "Madhive",
 "tier": "newgrad"
@@ -2181,6 +2193,12 @@
 "ats": "ashby",
 "token": "spade",
 "name": "Spade",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "spear-ai",
+"name": "Spear AI",
 "tier": "newgrad"
 },
 {
@@ -3421,6 +3439,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "dhigroupinc",
+"name": "DHI Group",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "dhpace",
 "name": "DH Pace",
 "tier": "newgrad"
@@ -4497,6 +4521,12 @@
 "ats": "greenhouse",
 "token": "nisc",
 "name": "National Information Solutions Cooperative (NISC)",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
+"token": "northmarq",
+"name": "Northmarq",
 "tier": "newgrad"
 },
 {
@@ -12385,6 +12415,12 @@
 },
 {
 "ats": "workday",
+"token": "finastra.wd3.myworkdayjobs.com|finastra|FINC",
+"name": "Finastra",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "finning.wd3.myworkdayjobs.com|finning|External",
 "name": "Finning",
 "tier": "newgrad"
@@ -14625,6 +14661,12 @@
 "ats": "workday",
 "token": "onto.wd1.myworkdayjobs.com|onto|onto_careers",
 "name": "Onto Innovation",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "ordnancesurvey.wd3.myworkdayjobs.com|ordnancesurvey|OS_Careers",
+"name": "Ordnance Survey",
 "tier": "newgrad"
 },
 {
@@ -23275,12 +23317,6 @@
 },
 {
 "ats": "ashby",
-"token": "spear-ai",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "ashby",
 "token": "Spectral Labs",
 "name": "",
 "tier": "broad"
@@ -29463,12 +29499,6 @@
 "ats": "greenhouse",
 "token": "dexory",
 "name": "Dexory",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
-"token": "dhigroupinc",
-"name": "DHI Group, Inc.",
 "tier": "broad"
 },
 {
@@ -35991,12 +36021,6 @@
 "ats": "greenhouse",
 "token": "northbeam",
 "name": "Northbeam",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
-"token": "northmarq",
-"name": "Northmarq",
 "tier": "broad"
 },
 {
@@ -70791,12 +70815,6 @@
 "ats": "workday",
 "token": "fina.wd103.myworkdayjobs.com|fina|DeloitteRecrute",
 "name": "fina",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "finastra.wd3.myworkdayjobs.com|finastra|FINC",
-"name": "finastra",
 "tier": "broad"
 },
 {
