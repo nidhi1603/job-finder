@@ -91,6 +91,12 @@
 },
 {
 "ats": "ashby",
+"token": "agentdynamics",
+"name": "AgentDynamics",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "aiprise",
 "name": "AiPrise",
 "tier": "newgrad"
@@ -225,12 +231,6 @@
 "ats": "ashby",
 "token": "atominvest",
 "name": "Atominvest",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
-"token": "augmodo",
-"name": "Augmodo",
 "tier": "newgrad"
 },
 {
@@ -2263,6 +2263,12 @@
 },
 {
 "ats": "ashby",
+"token": "superlinear",
+"name": "Superlinear",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "surge-ai",
 "name": "Surge AI",
 "tier": "newgrad"
@@ -3081,12 +3087,6 @@
 "ats": "greenhouse",
 "token": "blockchain",
 "name": "Blockchain.com",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "bluelabsanalyticsinc",
-"name": "BlueLabs Analytics",
 "tier": "newgrad"
 },
 {
@@ -4495,6 +4495,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "ncinoinc",
+"name": "Ncino",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "nerostechnologies",
 "name": "Neros Technologies",
 "tier": "newgrad"
@@ -4557,18 +4563,6 @@
 "ats": "greenhouse",
 "token": "okx",
 "name": "OKX",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "olsson",
-"name": "Olsson",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "omadahealth",
-"name": "Omada Health",
 "tier": "newgrad"
 },
 {
@@ -6583,12 +6577,6 @@
 },
 {
 "ats": "icims",
-"token": "careers-rsandh.icims.com",
-"name": "RS&H",
-"tier": "newgrad"
-},
-{
-"ats": "icims",
 "token": "careers-rssb.icims.com",
 "name": "Rail Safety and Standards Board",
 "tier": "newgrad"
@@ -7083,6 +7071,12 @@
 "ats": "icims",
 "token": "studentemployment-stthomas.icims.com",
 "name": "University of St. Thomas",
+"tier": "newgrad"
+},
+{
+"ats": "icims",
+"token": "supplychain-na-urbn.icims.com",
+"name": "Urban Outfitters",
 "tier": "newgrad"
 },
 {
@@ -7825,12 +7819,6 @@
 },
 {
 "ats": "lever",
-"token": "planettechnologies",
-"name": "Planet Technologies",
-"tier": "newgrad"
-},
-{
-"ats": "lever",
 "token": "plus-2",
 "name": "PlusAI",
 "tier": "newgrad"
@@ -8169,12 +8157,6 @@
 "ats": "lever",
 "token": "verisinsights",
 "name": "Veris Insights",
-"tier": "newgrad"
-},
-{
-"ats": "lever",
-"token": "versapay",
-"name": "Versapay",
 "tier": "newgrad"
 },
 {
@@ -9117,12 +9099,6 @@
 "ats": "oraclecloud",
 "token": "hdjq.fa.us2.oraclecloud.com|CX_1",
 "name": "Emerson Electric",
-"tier": "newgrad"
-},
-{
-"ats": "oraclecloud",
-"token": "hdnn.fa.us6.oraclecloud.com|CX",
-"name": "Arconic",
 "tier": "newgrad"
 },
 {
@@ -11407,12 +11383,6 @@
 },
 {
 "ats": "workday",
-"token": "charlottenc.wd12.myworkdayjobs.com|charlottenc|citgov",
-"name": "City of Charlotte",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "chartermfg.wd5.myworkdayjobs.com|chartermfg|Charter_Careers",
 "name": "Charter Manufacturing",
 "tier": "newgrad"
@@ -13603,12 +13573,6 @@
 },
 {
 "ats": "workday",
-"token": "laticrete.wd1.myworkdayjobs.com|laticrete|laticreteinternational",
-"name": "Laticrete",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "latticesemi.wd5.myworkdayjobs.com|latticesemi|latticesemiconductorscareers",
 "name": "Lattice Semiconductor",
 "tier": "newgrad"
@@ -13821,12 +13785,6 @@
 "ats": "workday",
 "token": "magellanhealth.wd5.myworkdayjobs.com|magellanhealth|magellan_health_careers",
 "name": "Magellan Health",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "maricopa.wd1.myworkdayjobs.com|maricopa|jb_external",
-"name": "Judicial Branch of Arizona in Maricopa County",
 "tier": "newgrad"
 },
 {
@@ -17865,6 +17823,12 @@
 "ats": "ashby",
 "token": "audiohook",
 "name": "",
+"tier": "broad"
+},
+{
+"ats": "ashby",
+"token": "augmodo",
+"name": "Augmodo",
 "tier": "broad"
 },
 {
@@ -26971,6 +26935,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "bluelabsanalyticsinc",
+"name": "BlueLabs Analytics",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "bluelinkwireless",
 "name": "Blue Link Wireless an Authorized Retailer of AT&T",
 "tier": "broad"
@@ -35647,12 +35617,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "ncinoinc",
-"name": "nCino, Inc.",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
 "token": "ncsound",
 "name": "North Carolina Sound",
 "tier": "broad"
@@ -36397,8 +36361,20 @@
 },
 {
 "ats": "greenhouse",
+"token": "olsson",
+"name": "Olsson",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "olympusproperty",
 "name": "Olympus Property",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "omadahealth",
+"name": "Omada Health",
 "tier": "broad"
 },
 {
@@ -49701,6 +49677,12 @@
 "ats": "icims",
 "token": "careers-rrsc.icims.com",
 "name": "careers-rrsc",
+"tier": "broad"
+},
+{
+"ats": "icims",
+"token": "careers-rsandh.icims.com",
+"name": "RS&H",
 "tier": "broad"
 },
 {
@@ -63427,6 +63409,12 @@
 },
 {
 "ats": "oraclecloud",
+"token": "hdnn.fa.us6.oraclecloud.com|CX",
+"name": "Arconic",
+"tier": "broad"
+},
+{
+"ats": "oraclecloud",
 "token": "hdnn.fa.us6.oraclecloud.com|CX_1",
 "name": "hdnn",
 "tier": "broad"
@@ -68235,6 +68223,12 @@
 "ats": "workday",
 "token": "chaptershealth.wd5.myworkdayjobs.com|chaptershealth|jobs",
 "name": "chaptershealth",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "charlottenc.wd12.myworkdayjobs.com|charlottenc|citgov",
+"name": "City of Charlotte",
 "tier": "broad"
 },
 {
@@ -74091,6 +74085,12 @@
 "ats": "workday",
 "token": "languageline.wd5.myworkdayjobs.com|languageline|PSG_Careers",
 "name": "languageline",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "laticrete.wd1.myworkdayjobs.com|laticrete|laticreteinternational",
+"name": "Laticrete",
 "tier": "broad"
 },
 {
