@@ -1579,12 +1579,6 @@
 },
 {
 "ats": "ashby",
-"token": "newlantern",
-"name": "New Lantern",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
 "token": "nexttoken",
 "name": "NextToken",
 "tier": "newgrad"
@@ -2337,6 +2331,12 @@
 "ats": "ashby",
 "token": "thumbtack",
 "name": "Thumbtack",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "topline-pro",
+"name": "Topline Pro",
 "tier": "newgrad"
 },
 {
@@ -5179,6 +5179,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "stokespacetechnologies",
+"name": "Stoke Space",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "stratacareers",
 "name": "Strata Decision Technology",
 "tier": "newgrad"
@@ -7503,6 +7509,12 @@
 "ats": "lever",
 "token": "galatea-associates",
 "name": "Galatea Associates",
+"tier": "newgrad"
+},
+{
+"ats": "lever",
+"token": "gauntlet",
+"name": "Gauntlet Networks",
 "tier": "newgrad"
 },
 {
@@ -10135,12 +10147,6 @@
 },
 {
 "ats": "workday",
-"token": "agilonhealth.wd1.myworkdayjobs.com|agilonhealth|External",
-"name": "agilon health",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "aig.wd1.myworkdayjobs.com|aig|aig",
 "name": "AIG",
 "tier": "newgrad"
@@ -11485,6 +11491,12 @@
 },
 {
 "ats": "workday",
+"token": "cityutilities.wd5.myworkdayjobs.com|cityutilities|Careers",
+"name": "City Utilities of Springfield",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "clarioclinical.wd1.myworkdayjobs.com|clarioclinical|clarioclinical_careers",
 "name": "Clairo",
 "tier": "newgrad"
@@ -12013,6 +12025,12 @@
 },
 {
 "ats": "workday",
+"token": "dulyhealthandcare.wd1.myworkdayjobs.com|dulyhealthandcare|Duly",
+"name": "Duly Health and Care",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "dutchbros.wd1.myworkdayjobs.com|dutchbros|DBShops",
 "name": "Dutch Bros",
 "tier": "newgrad"
@@ -12301,6 +12319,12 @@
 },
 {
 "ats": "workday",
+"token": "faithtechnologies.wd1.myworkdayjobs.com|faithtechnologies|fti",
+"name": "Faith Technologies",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "fanniemae.wd1.myworkdayjobs.com|fanniemae|FannieMaeCareers",
 "name": "Fannie Mae",
 "tier": "newgrad"
@@ -12405,12 +12429,6 @@
 "ats": "workday",
 "token": "finra.wd1.myworkdayjobs.com|finra|FINRA",
 "name": "Finra",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "firstquantum.wd3.myworkdayjobs.com|firstquantum|First_Quantum_Careers",
-"name": "First Quantum Minerals",
 "tier": "newgrad"
 },
 {
@@ -13665,12 +13683,6 @@
 "ats": "workday",
 "token": "litera.wd12.myworkdayjobs.com|litera|Litera_Careers",
 "name": "Litera",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "littelfuse.wd1.myworkdayjobs.com|littelfuse|Littelfuse-Careers",
-"name": "Littelfuse",
 "tier": "newgrad"
 },
 {
@@ -15667,12 +15679,6 @@
 },
 {
 "ats": "workday",
-"token": "solenis.wd1.myworkdayjobs.com|solenis|Solenis",
-"name": "Solenis",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "solera.wd5.myworkdayjobs.com|solera|global_career_site",
 "name": "Solera Holdings",
 "tier": "newgrad"
@@ -15771,12 +15777,6 @@
 "ats": "workday",
 "token": "starfish.wd501.myworkdayjobs.com|starfish|Careers",
 "name": "Torch Technologies",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "starrcompanies.wd1.myworkdayjobs.com|starrcompanies|careers",
-"name": "Starr Insurance",
 "tier": "newgrad"
 },
 {
@@ -23744,12 +23744,6 @@
 {
 "ats": "ashby",
 "token": "Tools for Humanity",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "ashby",
-"token": "topline-pro",
 "name": "",
 "tier": "broad"
 },
@@ -40281,12 +40275,6 @@
 "ats": "greenhouse",
 "token": "stockx",
 "name": "StockX",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
-"token": "stokespacetechnologies",
-"name": "Stoke Space ",
 "tier": "broad"
 },
 {
@@ -74371,6 +74359,12 @@
 },
 {
 "ats": "workday",
+"token": "littelfuse.wd1.myworkdayjobs.com|littelfuse|Littelfuse-Careers",
+"name": "Littelfuse",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "littelfuse.wd1.myworkdayjobs.com|littelfuse|littelfuse-careers",
 "name": "littelfuse",
 "tier": "broad"
@@ -80227,6 +80221,12 @@
 },
 {
 "ats": "workday",
+"token": "solenis.wd1.myworkdayjobs.com|solenis|Solenis",
+"name": "Solenis",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "solenis.wd1.myworkdayjobs.com|solenis|solenis",
 "name": "solenis",
 "tier": "broad"
@@ -80535,6 +80535,12 @@
 "ats": "workday",
 "token": "stark.wd3.myworkdayjobs.com|stark|Stark-UK-Careers",
 "name": "stark",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "starrcompanies.wd1.myworkdayjobs.com|starrcompanies|careers",
+"name": "Starr Insurance",
 "tier": "broad"
 },
 {
