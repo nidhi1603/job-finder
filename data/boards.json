@@ -3889,12 +3889,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "growthloop",
-"name": "GrowthLoop",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "grvty",
 "name": "GRVTY",
 "tier": "newgrad"
@@ -4233,12 +4227,6 @@
 "ats": "greenhouse",
 "token": "leolabsinc",
 "name": "LeoLabs",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "lexingtonmedical",
-"name": "Lexington Medical",
 "tier": "newgrad"
 },
 {
@@ -4725,12 +4713,6 @@
 "ats": "greenhouse",
 "token": "phoenixcontact",
 "name": "Phoenix Contact",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "picoquantitativetrading",
-"name": "Pico",
 "tier": "newgrad"
 },
 {
@@ -8383,12 +8365,6 @@
 },
 {
 "ats": "oraclecloud",
-"token": "edqv.fa.us2.oraclecloud.com|CX",
-"name": "GCI",
-"tier": "newgrad"
-},
-{
-"ats": "oraclecloud",
 "token": "edyy.fa.us2.oraclecloud.com|CX_2002",
 "name": "Sinclair",
 "tier": "newgrad"
@@ -9711,12 +9687,6 @@
 "ats": "workable",
 "token": "rmf-engineering-inc",
 "name": "RMF Engineering",
-"tier": "newgrad"
-},
-{
-"ats": "workable",
-"token": "rokt",
-"name": "Rokt",
 "tier": "newgrad"
 },
 {
@@ -13537,20 +13507,20 @@
 },
 {
 "ats": "workday",
-"token": "kla.wd1.myworkdayjobs.com|kla|Search",
-"name": "KLA",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "kla.wd1.myworkdayjobs.com|kla|search",
 "name": "KLA Corporation",
 "tier": "newgrad"
 },
 {
 "ats": "workday",
-"token": "kla.wd1.myworkdayjobs.com|kla|UR",
+"token": "kla.wd1.myworkdayjobs.com|kla|Search",
 "name": "KLA",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "kla.wd1.myworkdayjobs.com|kla|UR",
+"name": "KLA Corporation",
 "tier": "newgrad"
 },
 {
@@ -32011,6 +31981,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "growthloop",
+"name": "GrowthLoop",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "gruns",
 "name": "Gr\u00fcns",
 "tier": "broad"
@@ -37281,6 +37257,12 @@
 "ats": "greenhouse",
 "token": "pia",
 "name": "WePractice (Psychotherapeut:in in Weiterbildung)",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "picoquantitativetrading",
+"name": "Pico",
 "tier": "broad"
 },
 {
@@ -57133,6 +57115,12 @@
 },
 {
 "ats": "oraclecloud",
+"token": "edqv.fa.us2.oraclecloud.com|CX",
+"name": "GCI",
+"tier": "broad"
+},
+{
+"ats": "oraclecloud",
 "token": "edsv.fa.us2.oraclecloud.com|CX",
 "name": "edsv",
 "tier": "broad"
@@ -64869,6 +64857,12 @@
 "ats": "workable",
 "token": "apm-manufacturing",
 "name": "APM Manufacturing",
+"tier": "broad"
+},
+{
+"ats": "workable",
+"token": "rokt",
+"name": "Rokt",
 "tier": "broad"
 },
 {
