@@ -1201,6 +1201,12 @@
 },
 {
 "ats": "ashby",
+"token": "january",
+"name": "January",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "jerry.ai",
 "name": "Jerry",
 "tier": "newgrad"
@@ -1221,6 +1227,12 @@
 "ats": "ashby",
 "token": "julius",
 "name": "Julius AI",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "kafene",
+"name": "Kafene",
 "tier": "newgrad"
 },
 {
@@ -3823,6 +3835,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "gitlab",
+"name": "GitLab",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "gleanwork",
 "name": "Glean",
 "tier": "newgrad"
@@ -4034,7 +4052,7 @@
 {
 "ats": "greenhouse",
 "token": "impact",
-"name": " impact.com ",
+"name": "impact.com",
 "tier": "newgrad"
 },
 {
@@ -7627,12 +7645,6 @@
 },
 {
 "ats": "lever",
-"token": "lightship",
-"name": "Lightship RV",
-"tier": "newgrad"
-},
-{
-"ats": "lever",
 "token": "lumaril-corporation",
 "name": "Lumaril",
 "tier": "newgrad"
@@ -8113,6 +8125,12 @@
 },
 {
 "ats": "lever",
+"token": "txse",
+"name": "TXSE",
+"tier": "newgrad"
+},
+{
+"ats": "lever",
 "token": "until",
 "name": "UntilLabs",
 "tier": "newgrad"
@@ -8223,6 +8241,12 @@
 "ats": "lever",
 "token": "z1tech",
 "name": "Z1 Tech",
+"tier": "newgrad"
+},
+{
+"ats": "lever",
+"token": "zaimler",
+"name": "zaimler",
 "tier": "newgrad"
 },
 {
@@ -11023,12 +11047,6 @@
 },
 {
 "ats": "workday",
-"token": "brookfield.wd5.myworkdayjobs.com|brookfield|bpandc",
-"name": "Argo Group",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
 "name": "Brookfield",
 "tier": "newgrad"
@@ -11461,6 +11479,12 @@
 },
 {
 "ats": "workday",
+"token": "clark.wd503.myworkdayjobs.com|clark|clarkexternal",
+"name": "Clark Construction",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "clearesult.wd1.myworkdayjobs.com|clearesult|CLEAResult_External_Careers",
 "name": "CLEAResult",
 "tier": "newgrad"
@@ -11677,12 +11701,6 @@
 },
 {
 "ats": "workday",
-"token": "crosscountrymortgage.wd1.myworkdayjobs.com|crosscountrymortgage|CCMCareers",
-"name": "CrossCountry Mortgage",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "crowdstrike.wd5.myworkdayjobs.com|crowdstrike|crowdstrikecareers",
 "name": "Crowdstrike",
 "tier": "newgrad"
@@ -11779,13 +11797,13 @@
 },
 {
 "ats": "workday",
-"token": "danaher.wd1.myworkdayjobs.com|danaher|DanaherJobs",
+"token": "danaher.wd1.myworkdayjobs.com|danaher|danaherjobs",
 "name": "Danaher Corporation",
 "tier": "newgrad"
 },
 {
 "ats": "workday",
-"token": "danaher.wd1.myworkdayjobs.com|danaher|danaherjobs",
+"token": "danaher.wd1.myworkdayjobs.com|danaher|DanaherJobs",
 "name": "Danaher Corporation",
 "tier": "newgrad"
 },
@@ -12745,12 +12763,6 @@
 },
 {
 "ats": "workday",
-"token": "greystar.wd1.myworkdayjobs.com|greystar|International_Career_Site",
-"name": "Greystar Worldwide",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "groundswell.wd12.myworkdayjobs.com|groundswell|groundswell",
 "name": "Groundswell",
 "tier": "newgrad"
@@ -12927,6 +12939,12 @@
 "ats": "workday",
 "token": "hoganas.wd3.myworkdayjobs.com|hoganas|Careers",
 "name": "H\u00f6gan\u00e4s",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "holycross.wd12.myworkdayjobs.com|holycross|careers",
+"name": "College of the Holy Cross",
 "tier": "newgrad"
 },
 {
@@ -13345,12 +13363,6 @@
 },
 {
 "ats": "workday",
-"token": "jcrew.wd1.myworkdayjobs.com|jcrew|MadewellCareers",
-"name": "J.Crew",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "jda.wd5.myworkdayjobs.com|jda|JDA_Careers",
 "name": "Blue Yonder",
 "tier": "newgrad"
@@ -13507,14 +13519,14 @@
 },
 {
 "ats": "workday",
-"token": "kla.wd1.myworkdayjobs.com|kla|search",
-"name": "KLA Corporation",
+"token": "kla.wd1.myworkdayjobs.com|kla|Search",
+"name": "KLA",
 "tier": "newgrad"
 },
 {
 "ats": "workday",
-"token": "kla.wd1.myworkdayjobs.com|kla|Search",
-"name": "KLA",
+"token": "kla.wd1.myworkdayjobs.com|kla|search",
+"name": "KLA Corporation",
 "tier": "newgrad"
 },
 {
@@ -14121,12 +14133,6 @@
 "ats": "workday",
 "token": "mpc.wd1.myworkdayjobs.com|mpc|MPCCareers",
 "name": "Marathon Petroleum",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "mrisoftware.wd501.myworkdayjobs.com|mrisoftware|External_CareerSite",
-"name": "MRI Software",
 "tier": "newgrad"
 },
 {
@@ -15013,6 +15019,12 @@
 },
 {
 "ats": "workday",
+"token": "qnity.wd503.myworkdayjobs.com|qnity|Jobs",
+"name": "Qnity",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "qtsdatacenters.wd5.myworkdayjobs.com|qtsdatacenters|qts",
 "name": "QTS",
 "tier": "newgrad"
@@ -15637,12 +15649,6 @@
 },
 {
 "ats": "workday",
-"token": "solera.wd5.myworkdayjobs.com|solera|global_career_site",
-"name": "Solera Holdings",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "son.wd108.myworkdayjobs.com|son|NebraskaStateCareers",
 "name": "State of Nebraska",
 "tier": "newgrad"
@@ -15687,12 +15693,6 @@
 "ats": "workday",
 "token": "spectris.wd3.myworkdayjobs.com|spectris|HBK_Careers",
 "name": "Hottinger Br\u00fcel & Kjaer (HBK)",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "spectris.wd3.myworkdayjobs.com|spectris|Malvern_Panalytical_Careers",
-"name": "Malvern Panalytical",
 "tier": "newgrad"
 },
 {
@@ -20474,12 +20474,6 @@
 {
 "ats": "ashby",
 "token": "jane",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "ashby",
-"token": "january",
 "name": "",
 "tier": "broad"
 },
@@ -31629,12 +31623,6 @@
 "ats": "greenhouse",
 "token": "gitai",
 "name": "GITAI",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
-"token": "gitlab",
-"name": "GitLab",
 "tier": "broad"
 },
 {
@@ -67453,6 +67441,12 @@
 },
 {
 "ats": "workday",
+"token": "brookfield.wd5.myworkdayjobs.com|brookfield|bpandc",
+"name": "Argo Group",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfieldproperties",
 "name": "brookfield",
 "tier": "broad"
@@ -68509,12 +68503,6 @@
 },
 {
 "ats": "workday",
-"token": "clark.wd503.myworkdayjobs.com|clark|clarkexternal",
-"name": "clark",
-"tier": "broad"
-},
-{
-"ats": "workday",
 "token": "clark.wd503.myworkdayjobs.com|clark|ShirleyExternal",
 "name": "clark",
 "tier": "broad"
@@ -68967,6 +68955,12 @@
 "ats": "workday",
 "token": "crossagency.wd1.myworkdayjobs.com|crossagency|CrossFinancialCareers",
 "name": "crossagency",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "crosscountrymortgage.wd1.myworkdayjobs.com|crosscountrymortgage|CCMCareers",
+"name": "CrossCountry Mortgage",
 "tier": "broad"
 },
 {
@@ -72151,6 +72145,12 @@
 },
 {
 "ats": "workday",
+"token": "greystar.wd1.myworkdayjobs.com|greystar|International_Career_Site",
+"name": "Greystar Worldwide",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "greystar.wd1.myworkdayjobs.com|greystar|international_career_site",
 "name": "greystar",
 "tier": "broad"
@@ -73605,6 +73605,12 @@
 "ats": "workday",
 "token": "jcrew.wd1.myworkdayjobs.com|jcrew|JCrewCareers",
 "name": "jcrew",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "jcrew.wd1.myworkdayjobs.com|jcrew|MadewellCareers",
+"name": "J.Crew",
 "tier": "broad"
 },
 {
@@ -75609,6 +75615,12 @@
 "ats": "workday",
 "token": "mq.wd3.myworkdayjobs.com|mq|CareersatMQ",
 "name": "mq",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "mrisoftware.wd501.myworkdayjobs.com|mrisoftware|External_CareerSite",
+"name": "MRI Software",
 "tier": "broad"
 },
 {
@@ -80227,6 +80239,12 @@
 },
 {
 "ats": "workday",
+"token": "solera.wd5.myworkdayjobs.com|solera|global_career_site",
+"name": "Solera Holdings",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "son.wd108.myworkdayjobs.com|son|nebraskastatecareers",
 "name": "son",
 "tier": "broad"
@@ -80325,6 +80343,12 @@
 "ats": "workday",
 "token": "spectris.wd3.myworkdayjobs.com|spectris|hbk_careers",
 "name": "spectris",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "spectris.wd3.myworkdayjobs.com|spectris|Malvern_Panalytical_Careers",
+"name": "Malvern Panalytical",
 "tier": "broad"
 },
 {
