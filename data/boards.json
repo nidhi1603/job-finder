@@ -1525,6 +1525,12 @@
 },
 {
 "ats": "ashby",
+"token": "monaco",
+"name": "Monaco",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "monogram",
 "name": "Monogram",
 "tier": "newgrad"
@@ -1947,6 +1953,12 @@
 "ats": "ashby",
 "token": "radiant-industries",
 "name": "Radiant",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "radical-health",
+"name": "Radical Health",
 "tier": "newgrad"
 },
 {
@@ -12985,6 +12997,12 @@
 },
 {
 "ats": "workday",
+"token": "hpe.wd5.myworkdayjobs.com|hpe|WFMathpe",
+"name": "Hewlett Packard Enterprise",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "hpinc.wd5.myworkdayjobs.com|hpinc|hpinc",
 "name": "Helmerich & Payne",
 "tier": "newgrad"
@@ -13893,6 +13911,12 @@
 "ats": "workday",
 "token": "mcw.wd503.myworkdayjobs.com|mcw|ExternalCareers",
 "name": "Medical College of Wisconsin",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "mdtkangaroo.wd108.myworkdayjobs.com|mdtkangaroo|MiniMedCareers",
+"name": "MiniMed",
 "tier": "newgrad"
 },
 {
@@ -15637,6 +15661,12 @@
 },
 {
 "ats": "workday",
+"token": "snapchat.wd1.myworkdayjobs.com|snapchat|sourced",
+"name": "Snap",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "snapfinance.wd1.myworkdayjobs.com|snapfinance|snap_external_careers",
 "name": "Snap Finance",
 "tier": "newgrad"
@@ -16201,6 +16231,12 @@
 },
 {
 "ats": "workday",
+"token": "trinityhealth.wd1.myworkdayjobs.com|trinityhealth|jobs",
+"name": "Trinity Health",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "trinzic.wd115.myworkdayjobs.com|trinzic|Trinzic_Careers",
 "name": "Trinzic",
 "tier": "newgrad"
@@ -16509,6 +16545,12 @@
 "ats": "workday",
 "token": "vantive.wd108.myworkdayjobs.com|vantive|Vantive",
 "name": "Vantive",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "vareximaging.wd103.myworkdayjobs.com|vareximaging|External_Career_Site",
+"name": "Varex Imaging",
 "tier": "newgrad"
 },
 {
@@ -21193,12 +21235,6 @@
 },
 {
 "ats": "ashby",
-"token": "monaco",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "ashby",
 "token": "monad.foundation",
 "name": "",
 "tier": "broad"
@@ -22334,12 +22370,6 @@
 {
 "ats": "ashby",
 "token": "radar",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "ashby",
-"token": "radical-health",
 "name": "",
 "tier": "broad"
 },
@@ -72967,12 +72997,6 @@
 },
 {
 "ats": "workday",
-"token": "hpe.wd5.myworkdayjobs.com|hpe|WFMathpe",
-"name": "hpe",
-"tier": "broad"
-},
-{
-"ats": "workday",
 "token": "hpe.wd5.myworkdayjobs.com|hpe|wfmathpe",
 "name": "hpe",
 "tier": "broad"
@@ -75081,12 +75105,6 @@
 "ats": "workday",
 "token": "mdlz.wd3.myworkdayjobs.com|mdlz|external",
 "name": "mdlz",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "mdtkangaroo.wd108.myworkdayjobs.com|mdtkangaroo|MiniMedCareers",
-"name": "mdtkangaroo",
 "tier": "broad"
 },
 {
@@ -81830,12 +81848,6 @@
 {
 "ats": "workday",
 "token": "trinityhealth.wd1.myworkdayjobs.com|trinityhealth|Jobs",
-"name": "trinityhealth",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "trinityhealth.wd1.myworkdayjobs.com|trinityhealth|jobs",
 "name": "trinityhealth",
 "tier": "broad"
 },
