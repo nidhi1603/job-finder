@@ -982,15 +982,6 @@
 "website": "https://ample.computer/",
 "yc_slug": "ample-computer"
 },
-"amprobotics": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-17",
-"name": "AMP Robotics",
-"raised": "$52M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
-},
 "andersenaggregator": {
 "boards": [],
 "checked": "2026-11-27",
@@ -1630,7 +1621,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Asterline",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -2126,6 +2117,15 @@
 "source": "sec",
 "website": ""
 },
+"beckleyclinicalpbc": {
+"boards": [],
+"checked": "2026-12-17",
+"date": "2026-12-16",
+"name": "Beckley Clinical, P.B.C.",
+"raised": "$2M raised (SEC Form D, Other Health Care)",
+"source": "sec",
+"website": ""
+},
 "beep": {
 "boards": [],
 "checked": "2026-11-27",
@@ -2143,7 +2143,7 @@
 ]
 ],
 "checked": "2026-12-12",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Before Health",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -3624,7 +3624,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Colony",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -3685,6 +3685,15 @@
 "date": "2026-09-16",
 "name": "Concorda",
 "raised": "$4M raised (SEC Form D, Computers)",
+"source": "sec",
+"website": ""
+},
+"conduitsecurity": {
+"boards": [],
+"checked": "2026-12-17",
+"date": "2026-12-16",
+"name": "Conduit Security",
+"raised": "$3M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
 },
@@ -4286,7 +4295,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "DataNode",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -6232,7 +6241,7 @@
 ]
 ],
 "checked": "2026-12-05",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Fluid",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -6314,6 +6323,15 @@
 "date": "2026-10-08",
 "name": "Fortastra",
 "raised": "$33M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
+"forus": {
+"boards": [],
+"checked": "2026-12-17",
+"date": "2026-12-16",
+"name": "Forus",
+"raised": "$177M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
 },
@@ -7511,7 +7529,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "HIRO Industries",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -7936,7 +7954,7 @@
 ]
 ],
 "checked": "2026-12-07",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Infinilearn",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -8317,7 +8335,7 @@
 ]
 ],
 "checked": "2026-12-08",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Jog",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -8590,6 +8608,15 @@
 "source": "yc",
 "website": "https://withkiwi.ai/",
 "yc_slug": "kiwi"
+},
+"klotheabio": {
+"boards": [],
+"checked": "2026-12-17",
+"date": "2026-12-16",
+"name": "Klothea Bio",
+"raised": "$10M raised (SEC Form D, Other Health Care)",
+"source": "sec",
+"website": ""
 },
 "koxa": {
 "boards": [],
@@ -9262,7 +9289,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Luminary",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -9742,7 +9769,7 @@
 ]
 ],
 "checked": "2026-12-01",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Melso",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -11721,6 +11748,15 @@
 "source": "sec",
 "website": ""
 },
+"overlandai": {
+"boards": [],
+"checked": "2026-12-17",
+"date": "2026-12-16",
+"name": "OVERLAND AI",
+"raised": "$100M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
 "overlordlabs": {
 "boards": [],
 "checked": "2026-11-27",
@@ -11932,6 +11968,15 @@
 "source": "yc",
 "website": "https://parasma.com",
 "yc_slug": "parasma"
+},
+"parcelsystems": {
+"boards": [],
+"checked": "2026-12-17",
+"date": "2026-12-16",
+"name": "Parcel Systems",
+"raised": "$6M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
 },
 "parnassuslabs": {
 "boards": [],
@@ -12597,15 +12642,6 @@
 "source": "sec",
 "website": ""
 },
-"portageai": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-17",
-"name": "Portage AI",
-"raised": "$3M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
-},
 "portagetechnologies": {
 "boards": [],
 "checked": "2026-11-27",
@@ -13044,7 +13080,7 @@
 ]
 ],
 "checked": "2026-12-03",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "ProtoFlow AI",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -13099,15 +13135,6 @@
 "date": "2026-10-07",
 "name": "Pyropic",
 "raised": "$1M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
-},
-"qlarisbio": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-17",
-"name": "Qlaris Bio",
-"raised": "$4M raised (SEC Form D, Biotechnology)",
 "source": "sec",
 "website": ""
 },
@@ -13739,7 +13766,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Render",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -13776,15 +13803,6 @@
 "date": "2026-12-09",
 "name": "Reputable Labs",
 "raised": "$2M raised (SEC Form D, Other Health Care)",
-"source": "sec",
-"website": ""
-},
-"reservoirneuroscience": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-17",
-"name": "Reservoir Neuroscience",
-"raised": "$3M raised (SEC Form D, Biotechnology)",
 "source": "sec",
 "website": ""
 },
@@ -14107,7 +14125,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Rook Space",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -14772,6 +14790,15 @@
 "source": "sec",
 "website": ""
 },
+"silverscottmines": {
+"boards": [],
+"checked": "2026-12-17",
+"date": "2026-12-16",
+"name": "SILVER SCOTT MINES",
+"raised": "$3M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
 "simantic": {
 "boards": [
 [
@@ -15066,6 +15093,15 @@
 "source": "sec",
 "website": ""
 },
+"sovraai": {
+"boards": [],
+"checked": "2026-12-17",
+"date": "2026-12-16",
+"name": "SOVRA AI",
+"raised": "$6M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
 "spaceflowtechnologies": {
 "boards": [
 [
@@ -15285,15 +15321,6 @@
 "source": "sec",
 "website": ""
 },
-"stellaautomotiveai": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-17",
-"name": "Stella Automotive AI",
-"raised": "$22M raised (SEC Form D, Other Technology)",
-"source": "sec",
-"website": ""
-},
 "stemonds": {
 "boards": [],
 "checked": "2026-12-11",
@@ -15398,15 +15425,6 @@
 "date": "2026-08-14",
 "name": "Strella Biotechnology",
 "raised": "$2M raised (SEC Form D, Biotechnology)",
-"source": "sec",
-"website": ""
-},
-"stridekick": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-17",
-"name": "Stridekick",
-"raised": "$1M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
 },
@@ -15752,6 +15770,15 @@
 "source": "yc",
 "website": "https://synaraops.com",
 "yc_slug": "synara"
+},
+"synmax": {
+"boards": [],
+"checked": "2026-12-17",
+"date": "2026-12-16",
+"name": "SynMax",
+"raised": "$20M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
 },
 "sznslabs": {
 "boards": [],
@@ -16296,15 +16323,6 @@
 "date": "2026-06-18",
 "name": "Tolerance Bio",
 "raised": "$15M raised (SEC Form D, Biotechnology)",
-"source": "sec",
-"website": ""
-},
-"toltiq": {
-"boards": [],
-"checked": "2026-11-27",
-"date": "2026-06-17",
-"name": "ToltIQ",
-"raised": "$14M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
 },
@@ -16979,6 +16997,15 @@
 "source": "sec",
 "website": ""
 },
+"vanta": {
+"boards": [],
+"checked": "2026-12-17",
+"date": "2026-12-17",
+"name": "Vanta",
+"raised": "$13M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
 "vantagehealth": {
 "boards": [],
 "checked": "2026-11-27",
@@ -17229,7 +17256,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Vibe Robotics",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -17827,7 +17854,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "name": "Xulux",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -17992,7 +18019,7 @@
 }
 },
 "meta": {
-"sec_last": "2026-12-16",
-"updated": "2026-12-16"
+"sec_last": "2026-12-17",
+"updated": "2026-12-17"
 }
 }
