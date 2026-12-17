@@ -3559,12 +3559,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "elevationscreditunion",
-"name": "Elevations Credit Union",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "elwoodtechnologies",
 "name": "Elwood Technologies",
 "tier": "newgrad"
@@ -4557,6 +4551,12 @@
 "ats": "greenhouse",
 "token": "nuancelabs",
 "name": "Nuance Labs",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
+"token": "oddball",
+"name": "Oddball",
 "tier": "newgrad"
 },
 {
@@ -6961,12 +6961,6 @@
 },
 {
 "ats": "icims",
-"token": "homeoffice-na-urbn.icims.com",
-"name": "URBN",
-"tier": "newgrad"
-},
-{
-"ats": "icims",
 "token": "ideas-sas.icims.com",
 "name": "IDeaS",
 "tier": "newgrad"
@@ -7713,6 +7707,12 @@
 "ats": "lever",
 "token": "mulliganfunding",
 "name": "Mulligan Funding",
+"tier": "newgrad"
+},
+{
+"ats": "lever",
+"token": "multiplylabs",
+"name": "Multiply Labs",
 "tier": "newgrad"
 },
 {
@@ -10917,12 +10917,6 @@
 "ats": "workday",
 "token": "blackstone.wd1.myworkdayjobs.com|blackstone|bx_external_site",
 "name": "Blackstone",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "bloomenergy.wd1.myworkdayjobs.com|bloomenergy|bloomenergycareers",
-"name": "Bloom Energy",
 "tier": "newgrad"
 },
 {
@@ -14149,12 +14143,6 @@
 },
 {
 "ats": "workday",
-"token": "movadogroup.wd1.myworkdayjobs.com|movadogroup|careers",
-"name": "Movado Group",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "mpc.wd1.myworkdayjobs.com|mpc|MPCCareers",
 "name": "Marathon Petroleum",
 "tier": "newgrad"
@@ -14499,6 +14487,12 @@
 "ats": "workday",
 "token": "nshe.wd1.myworkdayjobs.com|nshe|UNR-external",
 "name": "University of Nevada, Reno",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "nshs.wd1.myworkdayjobs.com|nshs|ns-eeh",
+"name": "Endeavor Health",
 "tier": "newgrad"
 },
 {
@@ -15081,6 +15075,12 @@
 "ats": "workday",
 "token": "radiancetech.wd12.myworkdayjobs.com|radiancetech|Radiance_External",
 "name": "Radiance Technologies",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "radiosystemscorporation.wd501.myworkdayjobs.com|radiosystemscorporation|psbcareers",
+"name": "PetSafe Brands",
 "tier": "newgrad"
 },
 {
@@ -30091,6 +30091,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "elevationscreditunion",
+"name": "Elevations Credit Union",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "eleviassociates",
 "name": "ELEVI Associates",
 "tier": "broad"
@@ -36207,12 +36213,6 @@
 "ats": "greenhouse",
 "token": "octus",
 "name": "Octus",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
-"token": "oddball",
-"name": "Oddball",
 "tier": "broad"
 },
 {
@@ -53181,6 +53181,12 @@
 "ats": "icims",
 "token": "homeoffice-eu-urbn.icims.com",
 "name": "homeoffice-eu-urbn",
+"tier": "broad"
+},
+{
+"ats": "icims",
+"token": "homeoffice-na-urbn.icims.com",
+"name": "URBN",
 "tier": "broad"
 },
 {
@@ -76539,12 +76545,6 @@
 "ats": "workday",
 "token": "nshe.wd1.myworkdayjobs.com|nshe|wnc-external",
 "name": "nshe",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "nshs.wd1.myworkdayjobs.com|nshs|ns-eeh",
-"name": "nshs",
 "tier": "broad"
 },
 {
