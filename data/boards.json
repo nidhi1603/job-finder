@@ -2011,6 +2011,12 @@
 },
 {
 "ats": "ashby",
+"token": "ria-money-transfer",
+"name": "Ria Money Transfer",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "rivet",
 "name": "Rivet Industries",
 "tier": "newgrad"
@@ -2791,6 +2797,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "ambiqmicroinc",
+"name": "Ambiq",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "americaninstitutesforresearch",
 "name": "American Institutes for Research",
 "tier": "newgrad"
@@ -3249,12 +3261,6 @@
 "ats": "greenhouse",
 "token": "chaosindustries",
 "name": "CHAOS Industries",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "charlesriverassociates",
-"name": "Charles River Associates (CRA)",
 "tier": "newgrad"
 },
 {
@@ -4215,12 +4221,6 @@
 "ats": "greenhouse",
 "token": "koddi",
 "name": "Koddi",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "kodiak",
-"name": "Kodiak Robotics",
 "tier": "newgrad"
 },
 {
@@ -9091,12 +9091,6 @@
 },
 {
 "ats": "oraclecloud",
-"token": "hdhe.fa.em3.oraclecloud.com|CX",
-"name": "Sainsbury's",
-"tier": "newgrad"
-},
-{
-"ats": "oraclecloud",
 "token": "hdhl.fa.us6.oraclecloud.com|CX_1",
 "name": "Stantec",
 "tier": "newgrad"
@@ -9523,6 +9517,12 @@
 },
 {
 "ats": "workable",
+"token": "infleqtion",
+"name": "Infleqtion",
+"tier": "newgrad"
+},
+{
+"ats": "workable",
 "token": "interimage",
 "name": "InterImage",
 "tier": "newgrad"
@@ -9699,12 +9699,6 @@
 "ats": "workable",
 "token": "prosync",
 "name": "Prosync",
-"tier": "newgrad"
-},
-{
-"ats": "workable",
-"token": "qodeworld",
-"name": "qode.world",
 "tier": "newgrad"
 },
 {
@@ -9987,6 +9981,12 @@
 "ats": "workday",
 "token": "abbott.wd5.myworkdayjobs.com|abbott|abbottcareers2",
 "name": "Abbott",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "abcfinancial.wd5.myworkdayjobs.com|abcfinancial|abcfinancialservices",
+"name": "ABC Fitness",
 "tier": "newgrad"
 },
 {
@@ -11293,6 +11293,12 @@
 },
 {
 "ats": "workday",
+"token": "ccc.wd5.myworkdayjobs.com|ccc|ccc_External",
+"name": "Altium Packaging",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "cccis.wd1.myworkdayjobs.com|cccis|broadbean_external",
 "name": "CCC Intelligent Solutions",
 "tier": "newgrad"
@@ -12195,12 +12201,6 @@
 "ats": "workday",
 "token": "equifax.wd5.myworkdayjobs.com|equifax|UR_External",
 "name": "Equifax",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "equinix.wd1.myworkdayjobs.com|equinix|External",
-"name": "Equinix",
 "tier": "newgrad"
 },
 {
@@ -13693,8 +13693,20 @@
 },
 {
 "ats": "workday",
+"token": "lloyds.wd3.myworkdayjobs.com|lloyds|Lloyds-of-London",
+"name": "Lloyd's",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "lnw.wd5.myworkdayjobs.com|lnw|lightwonderexternalcareers",
 "name": "Light & Wonder",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "lnw.wd5.myworkdayjobs.com|lnw|SciPlayExternalCareersSite",
+"name": "SciPlay",
 "tier": "newgrad"
 },
 {
@@ -25351,12 +25363,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "ambiqmicroinc",
-"name": "Ambiq Micro, Inc.",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
 "token": "amca",
 "name": "Amca",
 "tier": "broad"
@@ -27939,6 +27945,12 @@
 "ats": "greenhouse",
 "token": "charlesriveranalytics90",
 "name": "Charles River Analytics",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "charlesriverassociates",
+"name": "Charles River Associates (CRA)",
 "tier": "broad"
 },
 {
@@ -33747,6 +33759,12 @@
 "ats": "greenhouse",
 "token": "koboldmetalsdrc",
 "name": "KoBold Metals DRC",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "kodiak",
+"name": "Kodiak Robotics",
 "tier": "broad"
 },
 {
@@ -63325,6 +63343,12 @@
 },
 {
 "ats": "oraclecloud",
+"token": "hdhe.fa.em3.oraclecloud.com|CX",
+"name": "Sainsbury's",
+"tier": "broad"
+},
+{
+"ats": "oraclecloud",
 "token": "hdhl.fa.us6.oraclecloud.com|CX",
 "name": "hdhl",
 "tier": "broad"
@@ -64887,6 +64911,12 @@
 "ats": "workable",
 "token": "apm-manufacturing",
 "name": "APM Manufacturing",
+"tier": "broad"
+},
+{
+"ats": "workable",
+"token": "qodeworld",
+"name": "qode.world",
 "tier": "broad"
 },
 {
@@ -70213,6 +70243,12 @@
 },
 {
 "ats": "workday",
+"token": "equinix.wd1.myworkdayjobs.com|equinix|External",
+"name": "Equinix",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "equinix.wd1.myworkdayjobs.com|equinix|external",
 "name": "equinix",
 "tier": "broad"
@@ -74480,12 +74516,6 @@
 {
 "ats": "workday",
 "token": "lnw.wd5.myworkdayjobs.com|lnw|LightWonderExternalCareers",
-"name": "lnw",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "lnw.wd5.myworkdayjobs.com|lnw|SciPlayExternalCareersSite",
 "name": "lnw",
 "tier": "broad"
 },
