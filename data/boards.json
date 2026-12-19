@@ -973,12 +973,6 @@
 },
 {
 "ats": "ashby",
-"token": "gumloop",
-"name": "Gumloop",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
 "token": "Gumloop",
 "name": "Gumloop",
 "tier": "newgrad"
@@ -1023,6 +1017,12 @@
 "ats": "ashby",
 "token": "haydenai",
 "name": "Hayden AI",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "hedge",
+"name": "Hedge Specialty",
 "tier": "newgrad"
 },
 {
@@ -1083,6 +1083,12 @@
 "ats": "ashby",
 "token": "hooglee",
 "name": "Hooglee",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "horizon-intelligence-labs",
+"name": "Horizon Intelligence Labs",
 "tier": "newgrad"
 },
 {
@@ -1167,6 +1173,12 @@
 "ats": "ashby",
 "token": "inductive-automation-llc",
 "name": "Inductive Automation",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "inferact",
+"name": "Inferact",
 "tier": "newgrad"
 },
 {
@@ -1455,6 +1467,12 @@
 "ats": "ashby",
 "token": "matx",
 "name": "MatX",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "maxinsights",
+"name": "Maxinsights",
 "tier": "newgrad"
 },
 {
@@ -3007,6 +3025,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "axios",
+"name": "Axios",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "axle",
 "name": "Axle",
 "tier": "newgrad"
@@ -3225,12 +3249,6 @@
 "ats": "greenhouse",
 "token": "castelioncorporation",
 "name": "Castelion",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "catapultsports",
-"name": "Catapult",
 "tier": "newgrad"
 },
 {
@@ -6643,12 +6661,6 @@
 },
 {
 "ats": "icims",
-"token": "careers-southcoast.icims.com",
-"name": "Southcoast Health",
-"tier": "newgrad"
-},
-{
-"ats": "icims",
 "token": "careers-sri.icims.com",
 "name": "SRI International",
 "tier": "newgrad"
@@ -6705,12 +6717,6 @@
 "ats": "icims",
 "token": "careers-sysmex.icims.com",
 "name": "Sysmex",
-"tier": "newgrad"
-},
-{
-"ats": "icims",
-"token": "careers-teksynap.icims.com",
-"name": "TekSynap",
 "tier": "newgrad"
 },
 {
@@ -7285,12 +7291,6 @@
 },
 {
 "ats": "lever",
-"token": "bisnow",
-"name": "Bisnow",
-"tier": "newgrad"
-},
-{
-"ats": "lever",
 "token": "bloomon",
 "name": "Bloom & Wild Group",
 "tier": "newgrad"
@@ -7749,12 +7749,6 @@
 "ats": "lever",
 "token": "nomihealth",
 "name": "Nomi Health",
-"tier": "newgrad"
-},
-{
-"ats": "lever",
-"token": "npowermedicine",
-"name": "N-Power Medicine",
 "tier": "newgrad"
 },
 {
@@ -8289,12 +8283,6 @@
 "ats": "oraclecloud",
 "token": "ebcs.fa.em2.oraclecloud.com|CX_1",
 "name": "Arcadis",
-"tier": "newgrad"
-},
-{
-"ats": "oraclecloud",
-"token": "ebgj.fa.us2.oraclecloud.com|CX_1",
-"name": "Texas Instruments",
 "tier": "newgrad"
 },
 {
@@ -10113,6 +10101,12 @@
 "ats": "workday",
 "token": "aero.wd5.myworkdayjobs.com|aero|external",
 "name": "The Aerospace Corporation",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "aggreko.wd3.myworkdayjobs.com|aggreko|aggreko_careers_1",
+"name": "Aggreko",
 "tier": "newgrad"
 },
 {
@@ -12187,12 +12181,6 @@
 },
 {
 "ats": "workday",
-"token": "epicorsoftware.wd5.myworkdayjobs.com|epicorsoftware|epicorjobs",
-"name": "Epicor",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "equifax.wd5.myworkdayjobs.com|equifax|external",
 "name": "Equifax",
 "tier": "newgrad"
@@ -12741,12 +12729,6 @@
 "ats": "workday",
 "token": "goodwillaz.wd1.myworkdayjobs.com|goodwillaz|GoodwillAZ",
 "name": "Goodwill Industries International",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "goodwinprocter.wd5.myworkdayjobs.com|goodwinprocter|External_Careers",
-"name": "Goodwin",
 "tier": "newgrad"
 },
 {
@@ -15019,6 +15001,12 @@
 },
 {
 "ats": "workday",
+"token": "puma.wd502.myworkdayjobs.com|puma|jobs_at_puma",
+"name": "Puma",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "pureinsurance.wd5.myworkdayjobs.com|pureinsurance|pure",
 "name": "PURE Insurance",
 "tier": "newgrad"
@@ -15351,6 +15339,12 @@
 "ats": "workday",
 "token": "rollsroyce.wd3.myworkdayjobs.com|rollsroyce|Intern_Graduate",
 "name": "Rolls-Royce",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "rosendin.wd1.myworkdayjobs.com|rosendin|Careers",
+"name": "Rosendin",
 "tier": "newgrad"
 },
 {
@@ -16185,6 +16179,12 @@
 "ats": "workday",
 "token": "tplink.wd503.myworkdayjobs.com|tplink|External",
 "name": "TP-Link Systems",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "trafigura.wd3.myworkdayjobs.com|trafigura|TrafiguraCareerSite",
+"name": "Trafigura",
 "tier": "newgrad"
 },
 {
@@ -21074,12 +21074,6 @@
 {
 "ats": "ashby",
 "token": "maven-agi",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "ashby",
-"token": "maxinsights",
 "name": "",
 "tier": "broad"
 },
@@ -26317,12 +26311,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "axios",
-"name": "Axios",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
 "token": "axisteletherapy",
 "name": "AXIS Teletherapy ",
 "tier": "broad"
@@ -27753,6 +27741,12 @@
 "ats": "greenhouse",
 "token": "castlebrook",
 "name": "Castle Brook Academy ",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "catapultsports",
+"name": "Catapult",
 "tier": "broad"
 },
 {
@@ -50053,6 +50047,12 @@
 },
 {
 "ats": "icims",
+"token": "careers-southcoast.icims.com",
+"name": "Southcoast Health",
+"tier": "broad"
+},
+{
+"ats": "icims",
 "token": "careers-southend-borough-council.icims.com",
 "name": "careers-southend-borough-council",
 "tier": "broad"
@@ -50355,6 +50355,12 @@
 "ats": "icims",
 "token": "careers-tecequipment.icims.com",
 "name": "careers-tecequipment",
+"tier": "broad"
+},
+{
+"ats": "icims",
+"token": "careers-teksynap.icims.com",
+"name": "TekSynap",
 "tier": "broad"
 },
 {
@@ -55921,6 +55927,12 @@
 },
 {
 "ats": "lever",
+"token": "bisnow",
+"name": "Bisnow",
+"tier": "broad"
+},
+{
+"ats": "lever",
 "token": "bluelightconsulting",
 "name": "",
 "tier": "broad"
@@ -56829,6 +56841,12 @@
 "ats": "oraclecloud",
 "token": "ebfr.fa.us2.oraclecloud.com|jobs",
 "name": "ebfr",
+"tier": "broad"
+},
+{
+"ats": "oraclecloud",
+"token": "ebgj.fa.us2.oraclecloud.com|CX_1",
+"name": "Texas Instruments",
 "tier": "broad"
 },
 {
@@ -65359,12 +65377,6 @@
 },
 {
 "ats": "workday",
-"token": "aggreko.wd3.myworkdayjobs.com|aggreko|aggreko_careers_1",
-"name": "aggreko",
-"tier": "broad"
-},
-{
-"ats": "workday",
 "token": "agilent.wd5.myworkdayjobs.com|agilent|agilent_careers",
 "name": "agilent",
 "tier": "broad"
@@ -70215,6 +70227,12 @@
 "ats": "workday",
 "token": "eosgroup.wd3.myworkdayjobs.com|eosgroup|eos",
 "name": "eosgroup",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "epicorsoftware.wd5.myworkdayjobs.com|epicorsoftware|epicorjobs",
+"name": "Epicor",
 "tier": "broad"
 },
 {
@@ -78289,12 +78307,6 @@
 },
 {
 "ats": "workday",
-"token": "puma.wd502.myworkdayjobs.com|puma|jobs_at_puma",
-"name": "puma",
-"tier": "broad"
-},
-{
-"ats": "workday",
 "token": "puma.wd502.myworkdayjobs.com|puma|Work_at_stichd",
 "name": "puma",
 "tier": "broad"
@@ -81758,12 +81770,6 @@
 {
 "ats": "workday",
 "token": "trafigura.wd3.myworkdayjobs.com|trafigura|Puma_Energy_Careers",
-"name": "trafigura",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "trafigura.wd3.myworkdayjobs.com|trafigura|TrafiguraCareerSite",
 "name": "trafigura",
 "tier": "broad"
 },
