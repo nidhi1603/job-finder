@@ -1630,7 +1630,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Asterline",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -2152,7 +2152,7 @@
 ]
 ],
 "checked": "2026-12-12",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Before Health",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -2710,7 +2710,7 @@
 ]
 ],
 "checked": "2026-12-18",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Brookset",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -4338,7 +4338,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "DataNode",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -6293,7 +6293,7 @@
 ]
 ],
 "checked": "2026-12-05",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Fluid",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -7581,7 +7581,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "HIRO Industries",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -7997,7 +7997,7 @@
 ]
 ],
 "checked": "2026-12-07",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Infinilearn",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -8378,7 +8378,7 @@
 ]
 ],
 "checked": "2026-12-08",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Jog",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -9006,7 +9006,7 @@
 },
 "lineagecelltherapeutics": {
 "boards": [],
-"checked": "2026-11-28",
+"checked": "2026-12-20",
 "date": "2026-11-27",
 "name": "Lineage Cell Therapeutics",
 "raised": "$2M raised (SEC Form D, Biotechnology)",
@@ -9332,7 +9332,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Luminary",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -9808,7 +9808,7 @@
 ]
 ],
 "checked": "2026-12-01",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Melso",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -9969,6 +9969,21 @@
 "raised": "$4M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
+},
+"microsandbox": {
+"boards": [
+[
+"ycjobs",
+"microsandbox"
+]
+],
+"checked": "2026-12-20",
+"date": "2026-12-20",
+"name": "microsandbox",
+"raised": "Y Combinator X27",
+"source": "yc",
+"website": "https://microsandbox.dev",
+"yc_slug": "microsandbox"
 },
 "midwestbankcentre": {
 "boards": [],
@@ -11971,7 +11986,7 @@
 ]
 ],
 "checked": "2026-12-18",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Pancake",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -12408,7 +12423,7 @@
 ]
 ],
 "checked": "2026-12-18",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Phase Robotics",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -13185,7 +13200,7 @@
 ]
 ],
 "checked": "2026-12-03",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "ProtoFlow AI",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -13862,7 +13877,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Render",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -17334,7 +17349,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Vibe Robotics",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -17941,7 +17956,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "name": "Xulux",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -18106,7 +18121,7 @@
 }
 },
 "meta": {
-"sec_last": "2026-12-19",
-"updated": "2026-12-19"
+"sec_last": "2026-12-20",
+"updated": "2026-12-20"
 }
 }
