@@ -1033,12 +1033,6 @@
 },
 {
 "ats": "ashby",
-"token": "heron-power",
-"name": "Heron Power",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
 "token": "highbeam",
 "name": "Highbeam",
 "tier": "newgrad"
@@ -1771,6 +1765,12 @@
 },
 {
 "ats": "ashby",
+"token": "parambil",
+"name": "Parambil",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "parasail",
 "name": "Parasail",
 "tier": "newgrad"
@@ -1785,12 +1785,6 @@
 "ats": "ashby",
 "token": "parspec",
 "name": "Parspec",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
-"token": "patch.io",
-"name": "Patch",
 "tier": "newgrad"
 },
 {
@@ -2971,12 +2965,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "atomicmachines",
-"name": "Atomic Machines",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "atomicobject",
 "name": "Atomic Object",
 "tier": "newgrad"
@@ -3457,12 +3445,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "dbeconorthamerica",
-"name": "DB E.C.O. North America",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "ddome",
 "name": "DataDome",
 "tier": "newgrad"
@@ -3783,12 +3765,6 @@
 "ats": "greenhouse",
 "token": "freeformfuturecorp",
 "name": "Freeform",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "fschumacherco",
-"name": "F. Schumacher & Co.",
 "tier": "newgrad"
 },
 {
@@ -4239,12 +4215,6 @@
 "ats": "greenhouse",
 "token": "koddi",
 "name": "Koddi",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "krollbondratingagency",
-"name": "Kroll Bond Rating Agency",
 "tier": "newgrad"
 },
 {
@@ -4863,12 +4833,6 @@
 "ats": "greenhouse",
 "token": "radar",
 "name": "RADAR",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "radixuniversity",
-"name": "Radix Trading",
 "tier": "newgrad"
 },
 {
@@ -5589,12 +5553,6 @@
 "ats": "greenhouse",
 "token": "wilsonelser",
 "name": "Wilson Elser",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "wonderschool",
-"name": "Wonderschool",
 "tier": "newgrad"
 },
 {
@@ -6987,12 +6945,6 @@
 "ats": "icims",
 "token": "jobs-challp.icims.com",
 "name": "CHA Consulting",
-"tier": "newgrad"
-},
-{
-"ats": "icims",
-"token": "jobs-getty.icims.com",
-"name": "The J. Paul Getty Trust",
 "tier": "newgrad"
 },
 {
@@ -13183,12 +13135,6 @@
 },
 {
 "ats": "workday",
-"token": "integralife.wd1.myworkdayjobs.com|integralife|careers",
-"name": "Integra LifeSciences",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "integritymarketing.wd1.myworkdayjobs.com|integritymarketing|Integrity",
 "name": "Integrity",
 "tier": "newgrad"
@@ -14229,12 +14175,6 @@
 "ats": "workday",
 "token": "my7elevenhr.wd12.myworkdayjobs.com|my7elevenhr|Careers",
 "name": "7-Eleven",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "mydpr.wd5.myworkdayjobs.com|mydpr|11212017",
-"name": "DPR Family of Companies",
 "tier": "newgrad"
 },
 {
@@ -20221,6 +20161,12 @@
 },
 {
 "ats": "ashby",
+"token": "heron-power",
+"name": "Heron Power",
+"tier": "broad"
+},
+{
+"ats": "ashby",
 "token": "herondata",
 "name": "",
 "tier": "broad"
@@ -26041,6 +25987,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "atomicmachines",
+"name": "Atomic Machines",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "attain",
 "name": "Attain",
 "tier": "broad"
@@ -29251,6 +29203,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "dbeconorthamerica",
+"name": "DB E.C.O. North America",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "dcard",
 "name": "Dcard",
 "tier": "broad"
@@ -31413,6 +31371,12 @@
 "ats": "greenhouse",
 "token": "fsastorecom",
 "name": "Health-eCommerce.com",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "fschumacherco",
+"name": "F. Schumacher & Co.",
 "tier": "broad"
 },
 {
@@ -33789,6 +33753,12 @@
 "ats": "greenhouse",
 "token": "krafton",
 "name": "KRAFTON",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "krollbondratingagency",
+"name": "Kroll Bond Rating Agency",
 "tier": "broad"
 },
 {
@@ -38079,6 +38049,12 @@
 "ats": "greenhouse",
 "token": "radixexperienced",
 "name": "Radix Trading Experienced Job Board",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "radixuniversity",
+"name": "Radix Trading",
 "tier": "broad"
 },
 {
@@ -43011,6 +42987,12 @@
 "ats": "greenhouse",
 "token": "wolt",
 "name": "Wolt - English",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "wonderschool",
+"name": "Wonderschool",
 "tier": "broad"
 },
 {
@@ -53847,6 +53829,12 @@
 "ats": "icims",
 "token": "jobs-fishercareers.icims.com",
 "name": "jobs-fishercareers",
+"tier": "broad"
+},
+{
+"ats": "icims",
+"token": "jobs-getty.icims.com",
+"name": "The J. Paul Getty Trust",
 "tier": "broad"
 },
 {
@@ -75867,6 +75855,12 @@
 "ats": "workday",
 "token": "my1060wd.wd5.myworkdayjobs.com|my1060wd|Chicago_Cubs_FO",
 "name": "my1060wd",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "mydpr.wd5.myworkdayjobs.com|mydpr|11212017",
+"name": "DPR Family of Companies",
 "tier": "broad"
 },
 {
