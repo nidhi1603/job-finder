@@ -1630,7 +1630,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Asterline",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -2152,7 +2152,7 @@
 ]
 ],
 "checked": "2026-12-12",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Before Health",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -2710,7 +2710,7 @@
 ]
 ],
 "checked": "2026-12-18",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Brookset",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -3783,6 +3783,21 @@
 "source": "sec",
 "website": ""
 },
+"constor": {
+"boards": [
+[
+"ycjobs",
+"constor"
+]
+],
+"checked": "2026-12-21",
+"date": "2026-12-15",
+"name": "Constor",
+"raised": "Y Combinator F26",
+"source": "yc",
+"website": "https://constor.ai",
+"yc_slug": "constor"
+},
 "constructured": {
 "boards": [],
 "checked": "2026-12-09",
@@ -4338,7 +4353,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "DataNode",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -5596,6 +5611,15 @@
 "website": "https://ethos-space.com",
 "yc_slug": "ethos-space-resources"
 },
+"eubiosislabs": {
+"boards": [],
+"checked": "2026-12-21",
+"date": "2026-12-21",
+"name": "Eubiosis Labs",
+"raised": "$1M raised (SEC Form D, Biotechnology)",
+"source": "sec",
+"website": ""
+},
 "eulerity": {
 "boards": [
 [
@@ -6293,7 +6317,7 @@
 ]
 ],
 "checked": "2026-12-05",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Fluid",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -6879,6 +6903,15 @@
 "date": "2026-09-04",
 "name": "Gossamer Bio",
 "raised": "$25M raised (SEC Form D, Biotechnology)",
+"source": "sec",
+"website": ""
+},
+"gracecarenavigationservices": {
+"boards": [],
+"checked": "2026-12-21",
+"date": "2026-12-21",
+"name": "Grace Care Navigation Services",
+"raised": "$1M raised (SEC Form D, Other Health Care)",
 "source": "sec",
 "website": ""
 },
@@ -7581,7 +7614,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "HIRO Industries",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -7997,7 +8030,7 @@
 ]
 ],
 "checked": "2026-12-07",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Infinilearn",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -8378,7 +8411,7 @@
 ]
 ],
 "checked": "2026-12-08",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Jog",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -9332,7 +9365,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Luminary",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -9808,7 +9841,7 @@
 ]
 ],
 "checked": "2026-12-01",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Melso",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -9978,7 +10011,7 @@
 ]
 ],
 "checked": "2026-12-20",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "microsandbox",
 "raised": "Y Combinator X27",
 "source": "yc",
@@ -11986,7 +12019,7 @@
 ]
 ],
 "checked": "2026-12-18",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Pancake",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -12423,7 +12456,7 @@
 ]
 ],
 "checked": "2026-12-18",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Phase Robotics",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -13200,7 +13233,7 @@
 ]
 ],
 "checked": "2026-12-03",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "ProtoFlow AI",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -13877,7 +13910,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Render",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -17349,7 +17382,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Vibe Robotics",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -17956,7 +17989,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "name": "Xulux",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -18121,7 +18154,7 @@
 }
 },
 "meta": {
-"sec_last": "2026-12-20",
-"updated": "2026-12-20"
+"sec_last": "2026-12-21",
+"updated": "2026-12-21"
 }
 }
