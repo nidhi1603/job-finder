@@ -1747,6 +1747,12 @@
 },
 {
 "ats": "ashby",
+"token": "palisade-research",
+"name": "Palisade Research",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "pangramlabs",
 "name": "Pangram Labs",
 "tier": "newgrad"
@@ -1831,12 +1837,6 @@
 },
 {
 "ats": "ashby",
-"token": "picogrid",
-"name": "Picogrid",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
 "token": "plaid",
 "name": "Plaid",
 "tier": "newgrad"
@@ -1899,12 +1899,6 @@
 "ats": "ashby",
 "token": "prelim",
 "name": "Prelim",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
-"token": "probook",
-"name": "Probook",
 "tier": "newgrad"
 },
 {
@@ -2433,6 +2427,12 @@
 "ats": "ashby",
 "token": "turn-river",
 "name": "Turn/River Capital",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "tutor-intelligence",
+"name": "Tutor Intelligence",
 "tier": "newgrad"
 },
 {
@@ -3237,12 +3237,6 @@
 "ats": "greenhouse",
 "token": "castelioncorporation",
 "name": "Castelion",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "celigo",
-"name": "Celigo",
 "tier": "newgrad"
 },
 {
@@ -4399,12 +4393,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "mixpanel",
-"name": "Mixpanel",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "momentumcompany3",
 "name": "Momentum",
 "tier": "newgrad"
@@ -5125,12 +5113,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "stackline",
-"name": "Stackline",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "star-catcher",
 "name": "Star Catcher",
 "tier": "newgrad"
@@ -5547,12 +5529,6 @@
 "ats": "greenhouse",
 "token": "wheely",
 "name": "Wheely",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "wilsonelser",
-"name": "Wilson Elser",
 "tier": "newgrad"
 },
 {
@@ -12607,6 +12583,12 @@
 },
 {
 "ats": "workday",
+"token": "georgia.wd5.myworkdayjobs.com|georgia|TGC",
+"name": "State of Georgia",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "gevernova.wd5.myworkdayjobs.com|gevernova|only_confidential_executive_recruiting",
 "name": "GE Vernova",
 "tier": "newgrad"
@@ -13899,12 +13881,6 @@
 "ats": "workday",
 "token": "meijer.wd5.myworkdayjobs.com|meijer|Meijer",
 "name": "Meijer",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "memorialhealthcare.wd1.myworkdayjobs.com|memorialhealthcare|mhs_careers",
-"name": "Memorial Healthcare System",
 "tier": "newgrad"
 },
 {
@@ -16263,12 +16239,6 @@
 "ats": "workday",
 "token": "tulsacounty.wd1.myworkdayjobs.com|tulsacounty|tc",
 "name": "Tulsa County",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "turo.wd12.myworkdayjobs.com|turo|Turo_careers",
-"name": "Turo",
 "tier": "newgrad"
 },
 {
@@ -21975,6 +21945,12 @@
 "ats": "ashby",
 "token": "physicalintelligence",
 "name": "",
+"tier": "broad"
+},
+{
+"ats": "ashby",
+"token": "picogrid",
+"name": "Picogrid",
 "tier": "broad"
 },
 {
@@ -27753,6 +27729,12 @@
 "ats": "greenhouse",
 "token": "celerocommunicationsinc",
 "name": "Celero Communications, Inc.",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "celigo",
+"name": "Celigo",
 "tier": "broad"
 },
 {
@@ -35095,6 +35077,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "mixpanel",
+"name": "Mixpanel",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "mixtiles",
 "name": "Mixtiles",
 "tier": "broad"
@@ -40165,6 +40153,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "stackline",
+"name": "Stackline",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "staffbase",
 "name": "Staffbase",
 "tier": "broad"
@@ -42903,6 +42897,12 @@
 "ats": "greenhouse",
 "token": "williamvaughan",
 "name": "William Vaughan",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "wilsonelser",
+"name": "Wilson Elser",
 "tier": "broad"
 },
 {
@@ -71689,12 +71689,6 @@
 },
 {
 "ats": "workday",
-"token": "georgia.wd5.myworkdayjobs.com|georgia|TGC",
-"name": "georgia",
-"tier": "broad"
-},
-{
-"ats": "workday",
 "token": "georgia.wd5.myworkdayjobs.com|georgia|tgc",
 "name": "georgia",
 "tier": "broad"
@@ -82059,6 +82053,12 @@
 "ats": "workday",
 "token": "tulsacounty.wd1.myworkdayjobs.com|tulsacounty|TCSO",
 "name": "tulsacounty",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "turo.wd12.myworkdayjobs.com|turo|Turo_careers",
+"name": "Turo",
 "tier": "broad"
 },
 {
