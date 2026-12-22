@@ -5191,6 +5191,18 @@
 },
 {
 "ats": "greenhouse",
+"token": "tastylive",
+"name": "Tastylive",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
+"token": "tastytrade",
+"name": "tastytrade",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "tatari",
 "name": "Tatari",
 "tier": "newgrad"
@@ -5385,6 +5397,12 @@
 "ats": "greenhouse",
 "token": "ultimagenomics",
 "name": "Ultima Genomics",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
+"token": "umrfventures",
+"name": "UMRF Ventures Website",
 "tier": "newgrad"
 },
 {
@@ -9151,6 +9169,12 @@
 },
 {
 "ats": "workable",
+"token": "alloy-partners",
+"name": "Alloy Partners",
+"tier": "newgrad"
+},
+{
+"ats": "workable",
 "token": "alphax",
 "name": "AlphaHire",
 "tier": "newgrad"
@@ -12043,6 +12067,12 @@
 },
 {
 "ats": "workday",
+"token": "elliottdavis.wd5.myworkdayjobs.com|elliottdavis|ED",
+"name": "Elliott Davis",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "embryriddle.wd1.myworkdayjobs.com|embryriddle|External",
 "name": "Embry-Riddle Aeronautical University",
 "tier": "newgrad"
@@ -13563,6 +13593,12 @@
 "ats": "workday",
 "token": "likewize.wd1.myworkdayjobs.com|likewize|External",
 "name": "Likewize",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "lilly.wd115.myworkdayjobs.com|lilly|LLY",
+"name": "Lilly USA",
 "tier": "newgrad"
 },
 {
@@ -40797,18 +40833,6 @@
 "ats": "greenhouse",
 "token": "taskrabbit",
 "name": "Taskrabbit",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
-"token": "tastylive",
-"name": "",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
-"token": "tastytrade",
-"name": "",
 "tier": "broad"
 },
 {
@@ -74343,12 +74367,6 @@
 "ats": "workday",
 "token": "lighthouseelectric.wd108.myworkdayjobs.com|lighthouseelectric|LEC_Careers",
 "name": "lighthouseelectric",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "lilly.wd115.myworkdayjobs.com|lilly|LLY",
-"name": "lilly",
 "tier": "broad"
 },
 {
