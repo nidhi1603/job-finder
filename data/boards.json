@@ -1195,6 +1195,12 @@
 },
 {
 "ats": "ashby",
+"token": "ironsite",
+"name": "Ironsite",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "isembard",
 "name": "Isembard",
 "tier": "newgrad"
@@ -2205,6 +2211,12 @@
 "ats": "ashby",
 "token": "solace",
 "name": "Solace Health",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
+"token": "sophos",
+"name": "Sophos",
 "tier": "newgrad"
 },
 {
@@ -7645,6 +7657,12 @@
 },
 {
 "ats": "lever",
+"token": "mindy",
+"name": "Mindy Support",
+"tier": "newgrad"
+},
+{
+"ats": "lever",
 "token": "moo",
 "name": "moo",
 "tier": "newgrad"
@@ -11217,6 +11235,12 @@
 "ats": "workday",
 "token": "carrier.wd5.myworkdayjobs.com|carrier|jobs",
 "name": "Carrier Global",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "castandcrew.wd503.myworkdayjobs.com|castandcrew|CastandCrew",
+"name": "Cast & Crew",
 "tier": "newgrad"
 },
 {
