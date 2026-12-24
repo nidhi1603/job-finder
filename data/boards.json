@@ -661,6 +661,12 @@
 },
 {
 "ats": "ashby",
+"token": "dulo-technologies",
+"name": "Dulo",
+"tier": "newgrad"
+},
+{
+"ats": "ashby",
 "token": "dyna-robotics",
 "name": "Dyna Robotics",
 "tier": "newgrad"
@@ -1521,12 +1527,6 @@
 "ats": "ashby",
 "token": "miovision",
 "name": "Miovision",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
-"token": "mirage",
-"name": "Mirage",
 "tier": "newgrad"
 },
 {
@@ -3049,12 +3049,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "bandwidth",
-"name": "Bandwidth",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "barkleyokrp",
 "name": "BarkleyOKRP",
 "tier": "newgrad"
@@ -3301,8 +3295,8 @@
 },
 {
 "ats": "greenhouse",
-"token": "civisanalytics",
-"name": "Civis Analytics",
+"token": "civitech",
+"name": "Civitech",
 "tier": "newgrad"
 },
 {
@@ -3351,6 +3345,12 @@
 "ats": "greenhouse",
 "token": "cmt",
 "name": "Cambridge Mobile Telematics",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
+"token": "cognitiv",
+"name": "Cognitiv",
 "tier": "newgrad"
 },
 {
@@ -4879,12 +4879,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "reltio",
-"name": "Reltio",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "renaissancelearning-nam",
 "name": "Renaissance",
 "tier": "newgrad"
@@ -6199,12 +6193,6 @@
 },
 {
 "ats": "icims",
-"token": "careers-hga.icims.com",
-"name": "Hammel Green And Abrahamson (HGA)",
-"tier": "newgrad"
-},
-{
-"ats": "icims",
 "token": "careers-highmarkres.icims.com",
 "name": "Highmark Residential",
 "tier": "newgrad"
@@ -6447,12 +6435,6 @@
 "ats": "icims",
 "token": "careers-nrgmr.icims.com",
 "name": "National Research Group",
-"tier": "newgrad"
-},
-{
-"ats": "icims",
-"token": "careers-oldnational.icims.com",
-"name": "Old National Bank",
 "tier": "newgrad"
 },
 {
@@ -7305,12 +7287,6 @@
 "ats": "lever",
 "token": "cologix",
 "name": "Cologix",
-"tier": "newgrad"
-},
-{
-"ats": "lever",
-"token": "conversica",
-"name": "Conversica",
 "tier": "newgrad"
 },
 {
@@ -9115,12 +9091,6 @@
 },
 {
 "ats": "oraclecloud",
-"token": "ibnjjb.fa.ocs.oraclecloud.com|CX_1",
-"name": "Lifepoint Health",
-"tier": "newgrad"
-},
-{
-"ats": "oraclecloud",
 "token": "ibqbjb.fa.ocs.oraclecloud.com|Honeywell",
 "name": "Honeywell",
 "tier": "newgrad"
@@ -9489,6 +9459,12 @@
 "ats": "workable",
 "token": "intetics-2",
 "name": "Intetics",
+"tier": "newgrad"
+},
+{
+"ats": "workable",
+"token": "ist-precision",
+"name": "IST Precision",
 "tier": "newgrad"
 },
 {
@@ -10503,12 +10479,6 @@
 "ats": "workday",
 "token": "asurion.wd5.myworkdayjobs.com|asurion|asurioncareers_us",
 "name": "Asurion",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "athenahealth.wd1.myworkdayjobs.com|athenahealth|External",
-"name": "Athena Health",
 "tier": "newgrad"
 },
 {
@@ -11761,12 +11731,6 @@
 },
 {
 "ats": "workday",
-"token": "dairynet.wd1.myworkdayjobs.com|dairynet|DPCcareers",
-"name": "Dairyland Power Cooperative",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "dalcourmaclaren.wd3.myworkdayjobs.com|dalcourmaclaren|Dalcour-Maclaren-Careers",
 "name": "Dalcour Maclaren",
 "tier": "newgrad"
@@ -12193,12 +12157,6 @@
 },
 {
 "ats": "workday",
-"token": "esab.wd5.myworkdayjobs.com|esab|esabcareers",
-"name": "ESAB Corporation",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "essex.wd5.myworkdayjobs.com|essex|essexcareers",
 "name": "Essex",
 "tier": "newgrad"
@@ -12553,6 +12511,12 @@
 },
 {
 "ats": "workday",
+"token": "gaig.wd1.myworkdayjobs.com|gaig|National_Interstate_External",
+"name": "National Interstate Insurance",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "gapinc.wd1.myworkdayjobs.com|gapinc|GAPINC",
 "name": "GAP",
 "tier": "newgrad"
@@ -12729,6 +12693,12 @@
 "ats": "workday",
 "token": "granite.wd1.myworkdayjobs.com|granite|careers",
 "name": "Granite Construction",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "greatamerica.wd12.myworkdayjobs.com|greatamerica|greatamericacareers",
+"name": "GreatAmerica Financial Services",
 "tier": "newgrad"
 },
 {
@@ -14499,12 +14469,6 @@
 "ats": "workday",
 "token": "nwis.wd12.myworkdayjobs.com|nwis|NW",
 "name": "Nightwing Intelligence Solutions",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers",
-"name": "NewYork-Presbyterian",
 "tier": "newgrad"
 },
 {
@@ -21163,6 +21127,12 @@
 },
 {
 "ats": "ashby",
+"token": "mirage",
+"name": "Mirage",
+"tier": "broad"
+},
+{
+"ats": "ashby",
 "token": "mitti",
 "name": "",
 "tier": "broad"
@@ -26431,6 +26401,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "bandwidth",
+"name": "Bandwidth",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "banyansoftware",
 "name": "Banyan Software",
 "tier": "broad"
@@ -28117,6 +28093,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "civisanalytics",
+"name": "Civis Analytics",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "clara",
 "name": "Clara ",
 "tier": "broad"
@@ -28413,12 +28395,6 @@
 "ats": "greenhouse",
 "token": "cognite",
 "name": "Cognite - AI for Industry",
-"tier": "broad"
-},
-{
-"ats": "greenhouse",
-"token": "cognitiv",
-"name": "Cognitiv",
 "tier": "broad"
 },
 {
@@ -38383,6 +38359,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "reltio",
+"name": "Reltio",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "remason",
 "name": "R.E. Mason",
 "tier": "broad"
@@ -47161,6 +47143,12 @@
 },
 {
 "ats": "icims",
+"token": "careers-hga.icims.com",
+"name": "Hammel Green And Abrahamson (HGA)",
+"tier": "broad"
+},
+{
+"ats": "icims",
 "token": "careers-hgistores.icims.com",
 "name": "careers-hgistores",
 "tier": "broad"
@@ -48831,6 +48819,12 @@
 "ats": "icims",
 "token": "careers-odysseyconsult.icims.com",
 "name": "careers-odysseyconsult",
+"tier": "broad"
+},
+{
+"ats": "icims",
+"token": "careers-oldnational.icims.com",
+"name": "Old National Bank",
 "tier": "broad"
 },
 {
@@ -64339,6 +64333,12 @@
 },
 {
 "ats": "oraclecloud",
+"token": "ibnjjb.fa.ocs.oraclecloud.com|CX_1",
+"name": "Lifepoint Health",
+"tier": "broad"
+},
+{
+"ats": "oraclecloud",
 "token": "ibpcjb.fa.ocs.oraclecloud.com|CX_1",
 "name": "ibpcjb",
 "tier": "broad"
@@ -66669,6 +66669,12 @@
 "ats": "workday",
 "token": "athenago.wd108.myworkdayjobs.com|athenago|athena",
 "name": "athenago",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "athenahealth.wd1.myworkdayjobs.com|athenahealth|External",
+"name": "Athena Health",
 "tier": "broad"
 },
 {
@@ -70347,6 +70353,12 @@
 "ats": "workday",
 "token": "eroadgroup.wd3.myworkdayjobs.com|eroadgroup|EROAD",
 "name": "eroadgroup",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "esab.wd5.myworkdayjobs.com|esab|esabcareers",
+"name": "ESAB Corporation",
 "tier": "broad"
 },
 {
@@ -76737,6 +76749,12 @@
 "ats": "workday",
 "token": "nyp.wd1.myworkdayjobs.com|nyp|nyp_1199",
 "name": "nyp",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers",
+"name": "NewYork-Presbyterian",
 "tier": "broad"
 },
 {
