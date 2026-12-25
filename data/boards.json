@@ -3181,12 +3181,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "butternutbox",
-"name": "Butternut Box",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "bwaltpostings",
 "name": "Bridgewater Associates",
 "tier": "newgrad"
@@ -3399,12 +3393,6 @@
 "ats": "greenhouse",
 "token": "cpisecurity",
 "name": "CPI Security",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "cresta",
-"name": "Cresta",
 "tier": "newgrad"
 },
 {
@@ -3627,12 +3615,6 @@
 "ats": "greenhouse",
 "token": "epickids",
 "name": "Epic Kids",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "eudia",
-"name": "Eudia",
 "tier": "newgrad"
 },
 {
@@ -4531,6 +4513,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "novabiomedical",
+"name": "Nova Biomedical",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "nozominetworks",
 "name": "Nozomi Networks",
 "tier": "newgrad"
@@ -4695,12 +4683,6 @@
 "ats": "greenhouse",
 "token": "perscholashires",
 "name": "Per Scholas",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "personalisinc",
-"name": "Personalis",
 "tier": "newgrad"
 },
 {
@@ -6817,12 +6799,6 @@
 },
 {
 "ats": "icims",
-"token": "careersus-shure.icims.com",
-"name": "Shure",
-"tier": "newgrad"
-},
-{
-"ats": "icims",
 "token": "circetusa-kgpco.icims.com",
 "name": "Circet USA",
 "tier": "newgrad"
@@ -7551,12 +7527,6 @@
 "ats": "lever",
 "token": "kitware",
 "name": "Kitware",
-"tier": "newgrad"
-},
-{
-"ats": "lever",
-"token": "lcbcchurch",
-"name": "LCBC Church",
 "tier": "newgrad"
 },
 {
@@ -10963,6 +10933,12 @@
 },
 {
 "ats": "workday",
+"token": "brixmor.wd504.myworkdayjobs.com|brixmor|External_Career",
+"name": "Brixmor Property Group",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "broadcom.wd1.myworkdayjobs.com|broadcom|external_career",
 "name": "Broadcom Limited",
 "tier": "newgrad"
@@ -12259,12 +12235,6 @@
 },
 {
 "ats": "workday",
-"token": "fei.wd5.myworkdayjobs.com|fei|External",
-"name": "First Eagle Investments",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "ferguson.wd1.myworkdayjobs.com|ferguson|Ferguson_Experienced",
 "name": "Ferguson ",
 "tier": "newgrad"
@@ -13465,14 +13435,14 @@
 },
 {
 "ats": "workday",
-"token": "kla.wd1.myworkdayjobs.com|kla|Search",
-"name": "KLA",
+"token": "kla.wd1.myworkdayjobs.com|kla|search",
+"name": "KLA Corporation",
 "tier": "newgrad"
 },
 {
 "ats": "workday",
-"token": "kla.wd1.myworkdayjobs.com|kla|search",
-"name": "KLA Corporation",
+"token": "kla.wd1.myworkdayjobs.com|kla|Search",
+"name": "KLA",
 "tier": "newgrad"
 },
 {
@@ -14365,6 +14335,12 @@
 },
 {
 "ats": "workday",
+"token": "nmhs.wd108.myworkdayjobs.com|nmhs|NMHS",
+"name": "North Mississippi Health Services",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "nordic.wd1.myworkdayjobs.com|nordic|Nordic",
 "name": "Nordic",
 "tier": "newgrad"
@@ -14433,6 +14409,12 @@
 "ats": "workday",
 "token": "nshs.wd1.myworkdayjobs.com|nshs|ns-eeh",
 "name": "Endeavor Health",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "nsu.wd501.myworkdayjobs.com|nsu|nsu",
+"name": "Norfolk State University",
 "tier": "newgrad"
 },
 {
@@ -14535,6 +14517,12 @@
 "ats": "workday",
 "token": "oneoncology.wd1.myworkdayjobs.com|oneoncology|OneOncology",
 "name": "OneOncology",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "onni.wd10.myworkdayjobs.com|onni|Onni_External_Careers",
+"name": "Onni Group",
 "tier": "newgrad"
 },
 {
@@ -14793,6 +14781,12 @@
 "ats": "workday",
 "token": "plantemoran.wd1.myworkdayjobs.com|plantemoran|pmexternalcareers",
 "name": "Plante Moran",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "plmarketing.wd12.myworkdayjobs.com|plmarketing|plm",
+"name": "PL Marketing",
 "tier": "newgrad"
 },
 {
@@ -15325,14 +15319,14 @@
 },
 {
 "ats": "workday",
-"token": "ryder.wd5.myworkdayjobs.com|ryder|RyderCareers",
-"name": "Ryder System",
+"token": "ryder.wd5.myworkdayjobs.com|ryder|rydercareers",
+"name": "Ryder",
 "tier": "newgrad"
 },
 {
 "ats": "workday",
-"token": "ryder.wd5.myworkdayjobs.com|ryder|rydercareers",
-"name": "Ryder",
+"token": "ryder.wd5.myworkdayjobs.com|ryder|RyderCareers",
+"name": "Ryder System",
 "tier": "newgrad"
 },
 {
@@ -16695,6 +16689,12 @@
 "ats": "workday",
 "token": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
 "name": "Wells Fargo",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "wd108.myworkdaysite.com|tepa|Tepa",
+"name": "Tepa",
 "tier": "newgrad"
 },
 {
@@ -27295,6 +27295,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "butternutbox",
+"name": "Butternut Box",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "buynomics",
 "name": "Buynomics",
 "tier": "broad"
@@ -28957,6 +28963,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "cresta",
+"name": "Cresta",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "crestwoodcareers",
 "name": "Crestwood Behavioral Health",
 "tier": "broad"
@@ -30537,6 +30549,12 @@
 "ats": "greenhouse",
 "token": "eucalyptus",
 "name": "Careers at Eucalyptus",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "eudia",
+"name": "Eudia",
 "tier": "broad"
 },
 {
@@ -37227,6 +37245,12 @@
 "ats": "greenhouse",
 "token": "perryellisinternational",
 "name": "Perry Ellis International",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "personalisinc",
+"name": "Personalis",
 "tier": "broad"
 },
 {
@@ -51591,6 +51615,12 @@
 "ats": "icims",
 "token": "careersus-maxlinear.icims.com",
 "name": "careersus-maxlinear",
+"tier": "broad"
+},
+{
+"ats": "icims",
+"token": "careersus-shure.icims.com",
+"name": "Shure",
 "tier": "broad"
 },
 {
@@ -77025,12 +77055,6 @@
 "ats": "workday",
 "token": "oningroup.wd501.myworkdayjobs.com|oningroup|External",
 "name": "oningroup",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "onni.wd10.myworkdayjobs.com|onni|Onni_External_Careers",
-"name": "onni",
 "tier": "broad"
 },
 {
