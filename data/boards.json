@@ -1795,12 +1795,6 @@
 },
 {
 "ats": "ashby",
-"token": "parspec",
-"name": "Parspec",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
 "token": "pearlhealth",
 "name": "Pearl Health",
 "tier": "newgrad"
@@ -4023,6 +4017,12 @@
 "ats": "greenhouse",
 "token": "ieqcapital",
 "name": "IEQ Capital",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
+"token": "imanage",
+"name": "iManage",
 "tier": "newgrad"
 },
 {
@@ -8185,6 +8185,12 @@
 },
 {
 "ats": "oraclecloud",
+"token": "cbcz.fa.us2.oraclecloud.com|CX_1",
+"name": "OPEX",
+"tier": "newgrad"
+},
+{
+"ats": "oraclecloud",
 "token": "cva.fa.us1.oraclecloud.com|CX_3",
 "name": "Standard Aero",
 "tier": "newgrad"
@@ -8193,6 +8199,12 @@
 "ats": "oraclecloud",
 "token": "ebcs.fa.em2.oraclecloud.com|CX_1",
 "name": "Arcadis",
+"tier": "newgrad"
+},
+{
+"ats": "oraclecloud",
+"token": "ebfr.fa.us2.oraclecloud.com|jobs",
+"name": "Oceaneering",
 "tier": "newgrad"
 },
 {
@@ -8251,6 +8263,12 @@
 },
 {
 "ats": "oraclecloud",
+"token": "ecqf.fa.em2.oraclecloud.com|IpsosCareers",
+"name": "Ipsos",
+"tier": "newgrad"
+},
+{
+"ats": "oraclecloud",
 "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
 "name": "Vanderbilt University",
 "tier": "newgrad"
@@ -8295,6 +8313,12 @@
 "ats": "oraclecloud",
 "token": "edmn.fa.us2.oraclecloud.com|CX_1",
 "name": "Caesars Entertainment",
+"tier": "newgrad"
+},
+{
+"ats": "oraclecloud",
+"token": "edyo.fa.us2.oraclecloud.com|CX",
+"name": "Pike Corporation",
 "tier": "newgrad"
 },
 {
@@ -8833,6 +8857,12 @@
 },
 {
 "ats": "oraclecloud",
+"token": "fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
+"name": "Baptist Memorial Health Care",
+"tier": "newgrad"
+},
+{
+"ats": "oraclecloud",
 "token": "fa-ewub-saasfaprod1.fa.ocs.oraclecloud.com|CX_26",
 "name": "Duracell",
 "tier": "newgrad"
@@ -8883,6 +8913,12 @@
 "ats": "oraclecloud",
 "token": "fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
 "name": "GM financial",
+"tier": "newgrad"
+},
+{
+"ats": "oraclecloud",
+"token": "fda.fa.us1.oraclecloud.com|CX_1",
+"name": "The Manitowoc Company",
 "tier": "newgrad"
 },
 {
@@ -10453,12 +10489,6 @@
 },
 {
 "ats": "workday",
-"token": "athene.wd5.myworkdayjobs.com|athene|Apollo_Careers",
-"name": "Apollo Global",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "atriumhospitality.wd5.myworkdayjobs.com|atriumhospitality|atriumhospitality",
 "name": "Atrium Hospitality",
 "tier": "newgrad"
@@ -10707,12 +10737,6 @@
 "ats": "workday",
 "token": "bcbsaz.wd1.myworkdayjobs.com|bcbsaz|bcbsazcareers",
 "name": "Blue Cross Blue Shield of Arizona",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "bcbsla.wd1.myworkdayjobs.com|bcbsla|external",
-"name": "Blue Cross and Blue Shield of Louisiana ",
 "tier": "newgrad"
 },
 {
@@ -11473,6 +11497,12 @@
 },
 {
 "ats": "workday",
+"token": "collegeboard.wd1.myworkdayjobs.com|collegeboard|CBCareers",
+"name": "College Board",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "columbiasportswearcompany.wd5.myworkdayjobs.com|columbiasportswearcompany|Columbia_Career_Site",
 "name": "Columbia Sportswear Company",
 "tier": "newgrad"
@@ -11791,12 +11821,6 @@
 },
 {
 "ats": "workday",
-"token": "denverhealth.wd1.myworkdayjobs.com|denverhealth|DHHA-Main",
-"name": "Denver Health",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "dexcom.wd1.myworkdayjobs.com|dexcom|Dexcom",
 "name": "Dexcom",
 "tier": "newgrad"
@@ -11906,6 +11930,12 @@
 {
 "ats": "workday",
 "token": "dtna.wd5.myworkdayjobs.com|dtna|dtna_external",
+"name": "Daimler Truck",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "dtna.wd5.myworkdayjobs.com|dtna|DTNA_external",
 "name": "Daimler Truck",
 "tier": "newgrad"
 },
@@ -12063,6 +12093,12 @@
 "ats": "workday",
 "token": "endurance.wd103.myworkdayjobs.com|endurance|SompoInternational",
 "name": "Sompo International Holdings",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "energytransfer.wd503.myworkdayjobs.com|energytransfer|ET",
+"name": "Energy Transfer Partners",
 "tier": "newgrad"
 },
 {
@@ -12589,6 +12625,12 @@
 },
 {
 "ats": "workday",
+"token": "gfs.wd5.myworkdayjobs.com|gfs|freshstartfoods",
+"name": "Fresh Start Foods",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "ghr.wd1.myworkdayjobs.com|ghr|us-emplsv",
 "name": "Bank of America",
 "tier": "newgrad"
@@ -12825,6 +12867,12 @@
 "ats": "workday",
 "token": "hitachi.wd1.myworkdayjobs.com|hitachi|hitachi",
 "name": "Hitachi",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "hitt.wd503.myworkdayjobs.com|hitt|hitt",
+"name": "HITT Contracting",
 "tier": "newgrad"
 },
 {
@@ -13137,6 +13185,12 @@
 "ats": "workday",
 "token": "intuitive.wd1.myworkdayjobs.com|intuitive|irtc_careers",
 "name": "Intuitive Research and Technology Corporation",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "intuitivemachines.wd115.myworkdayjobs.com|intuitivemachines|lanterisspace",
+"name": "Lanteris Space Systems",
 "tier": "newgrad"
 },
 {
@@ -13485,6 +13539,12 @@
 "ats": "workday",
 "token": "lazboy.wd1.myworkdayjobs.com|lazboy|lzbcareers",
 "name": "La-Z-Boy",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "lbg.wd3.myworkdayjobs.com|lbg|Graduate_careers",
+"name": "Lloyds Bank",
 "tier": "newgrad"
 },
 {
@@ -13887,6 +13947,12 @@
 "ats": "workday",
 "token": "memorialhermann.wd5.myworkdayjobs.com|memorialhermann|external",
 "name": "Memorial Hermann",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "menarini.wd103.myworkdayjobs.com|menarini|Menarini_Global_Careers",
+"name": "Menarini Group",
 "tier": "newgrad"
 },
 {
@@ -14437,13 +14503,13 @@
 },
 {
 "ats": "workday",
-"token": "nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
+"token": "nvidia.wd5.myworkdayjobs.com|nvidia|nvidiaexternalcareersite",
 "name": "NVIDIA",
 "tier": "newgrad"
 },
 {
 "ats": "workday",
-"token": "nvidia.wd5.myworkdayjobs.com|nvidia|nvidiaexternalcareersite",
+"token": "nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
 "name": "NVIDIA",
 "tier": "newgrad"
 },
@@ -14715,6 +14781,12 @@
 "ats": "workday",
 "token": "pg.wd5.myworkdayjobs.com|pg|1000",
 "name": "Procter & Gamble (P&G)",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "phigroup.wd12.myworkdayjobs.com|phigroup|PHIAviationCareers",
+"name": "PHI Aviation",
 "tier": "newgrad"
 },
 {
@@ -15295,6 +15367,12 @@
 },
 {
 "ats": "workday",
+"token": "rush.wd501.myworkdayjobs.com|rush|JoinRush",
+"name": "Rush University System for Health",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "russell.wd5.myworkdayjobs.com|russell|russellinvestments",
 "name": "Russell Investments",
 "tier": "newgrad"
@@ -15741,12 +15819,6 @@
 "ats": "workday",
 "token": "stjude.wd1.myworkdayjobs.com|stjude|stjude",
 "name": "St. Jude Children's Research Hospital",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "stoneridge.wd5.myworkdayjobs.com|stoneridge|careers",
-"name": "Stoneridge",
 "tier": "newgrad"
 },
 {
@@ -16345,6 +16417,12 @@
 },
 {
 "ats": "workday",
+"token": "ultra.wd3.myworkdayjobs.com|ultra|um-careers",
+"name": "Ultra Maritime",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "umb.wd1.myworkdayjobs.com|umb|UMBExternal",
 "name": "UMB",
 "tier": "newgrad"
@@ -16899,6 +16977,12 @@
 "ats": "workday",
 "token": "workday.wd5.myworkdayjobs.com|workday|Workday_Jobs",
 "name": "Workday",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "worldpac.wd108.myworkdayjobs.com|worldpac|worldpac_careers",
+"name": "Worldpac",
 "tier": "newgrad"
 },
 {
@@ -56791,12 +56875,6 @@
 },
 {
 "ats": "oraclecloud",
-"token": "cbcz.fa.us2.oraclecloud.com|CX_1",
-"name": "cbcz",
-"tier": "broad"
-},
-{
-"ats": "oraclecloud",
 "token": "cbdt.fa.us2.oraclecloud.com|CX",
 "name": "cbdt",
 "tier": "broad"
@@ -56895,12 +56973,6 @@
 "ats": "oraclecloud",
 "token": "ebez.fa.us2.oraclecloud.com|CX_4",
 "name": "ebez",
-"tier": "broad"
-},
-{
-"ats": "oraclecloud",
-"token": "ebfr.fa.us2.oraclecloud.com|jobs",
-"name": "ebfr",
 "tier": "broad"
 },
 {
@@ -57074,12 +57146,6 @@
 {
 "ats": "oraclecloud",
 "token": "ecqf.fa.em2.oraclecloud.com|CX",
-"name": "ecqf",
-"tier": "broad"
-},
-{
-"ats": "oraclecloud",
-"token": "ecqf.fa.em2.oraclecloud.com|IpsosCareers",
 "name": "ecqf",
 "tier": "broad"
 },
@@ -57309,12 +57375,6 @@
 "ats": "oraclecloud",
 "token": "edym.fa.us2.oraclecloud.com|CX_1",
 "name": "edym",
-"tier": "broad"
-},
-{
-"ats": "oraclecloud",
-"token": "edyo.fa.us2.oraclecloud.com|CX",
-"name": "edyo",
 "tier": "broad"
 },
 {
@@ -62053,12 +62113,6 @@
 },
 {
 "ats": "oraclecloud",
-"token": "fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
-"name": "fa-ewpe-saasfaprod1",
-"tier": "broad"
-},
-{
-"ats": "oraclecloud",
 "token": "fa-ewph-saasfaprod1.fa.ocs.oraclecloud.com|CX_1001",
 "name": "fa-ewph-saasfaprod1",
 "tier": "broad"
@@ -62721,12 +62775,6 @@
 "ats": "oraclecloud",
 "token": "faulkner-iccjjb.fa.ocs.oraclecloud.com|CX_1",
 "name": "faulkner-iccjjb",
-"tier": "broad"
-},
-{
-"ats": "oraclecloud",
-"token": "fda.fa.us1.oraclecloud.com|CX_1",
-"name": "fda",
 "tier": "broad"
 },
 {
@@ -66715,6 +66763,12 @@
 },
 {
 "ats": "workday",
+"token": "athene.wd5.myworkdayjobs.com|athene|Apollo_Careers",
+"name": "Apollo Global",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "athene.wd5.myworkdayjobs.com|athene|athene_careers",
 "name": "athene",
 "tier": "broad"
@@ -69535,6 +69589,12 @@
 },
 {
 "ats": "workday",
+"token": "denverhealth.wd1.myworkdayjobs.com|denverhealth|DHHA-Main",
+"name": "Denver Health",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "deseretmanagement.wd1.myworkdayjobs.com|deseretmanagement|Boncom",
 "name": "deseretmanagement",
 "tier": "broad"
@@ -69854,12 +69914,6 @@
 {
 "ats": "workday",
 "token": "dtna.wd5.myworkdayjobs.com|dtna|DTNA_affiliate",
-"name": "dtna",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "dtna.wd5.myworkdayjobs.com|dtna|DTNA_external",
 "name": "dtna",
 "tier": "broad"
 },
@@ -71799,12 +71853,6 @@
 "ats": "workday",
 "token": "gevernova.wd5.myworkdayjobs.com|gevernova|Vernova_ExternalSite",
 "name": "gevernova",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "gfs.wd5.myworkdayjobs.com|gfs|freshstartfoods",
-"name": "gfs",
 "tier": "broad"
 },
 {
@@ -74251,12 +74299,6 @@
 },
 {
 "ats": "workday",
-"token": "lbg.wd3.myworkdayjobs.com|lbg|Graduate_careers",
-"name": "lbg",
-"tier": "broad"
-},
-{
-"ats": "workday",
 "token": "lbg.wd3.myworkdayjobs.com|lbg|lbg_Careers",
 "name": "lbg",
 "tier": "broad"
@@ -75333,12 +75375,6 @@
 "ats": "workday",
 "token": "memorialhealthcare.wd1.myworkdayjobs.com|memorialhealthcare|MHS_Careers",
 "name": "memorialhealthcare",
-"tier": "broad"
-},
-{
-"ats": "workday",
-"token": "menarini.wd103.myworkdayjobs.com|menarini|Menarini_Global_Careers",
-"name": "menarini",
 "tier": "broad"
 },
 {
