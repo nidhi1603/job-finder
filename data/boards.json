@@ -967,12 +967,6 @@
 },
 {
 "ats": "ashby",
-"token": "greenlitecareers",
-"name": "GreenLite",
-"tier": "newgrad"
-},
-{
-"ats": "ashby",
 "token": "gridcare",
 "name": "GridCARE",
 "tier": "newgrad"
@@ -3679,6 +3673,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "fedwritersinc",
+"name": "FedWriters",
+"tier": "newgrad"
+},
+{
+"ats": "greenhouse",
 "token": "figma",
 "name": "Figma",
 "tier": "newgrad"
@@ -3849,12 +3849,6 @@
 "ats": "greenhouse",
 "token": "gotion",
 "name": "Gotion",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "grafanalabs",
-"name": "Grafana Labs",
 "tier": "newgrad"
 },
 {
@@ -4347,12 +4341,6 @@
 "ats": "greenhouse",
 "token": "merqube",
 "name": "MerQube",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "metron",
-"name": "Metron",
 "tier": "newgrad"
 },
 {
@@ -5083,12 +5071,6 @@
 },
 {
 "ats": "greenhouse",
-"token": "speechify",
-"name": "Speechify",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
 "token": "srsacquiom",
 "name": "SRS Acquiom",
 "tier": "newgrad"
@@ -5421,12 +5403,6 @@
 "ats": "greenhouse",
 "token": "vailexa",
 "name": "Vailexa",
-"tier": "newgrad"
-},
-{
-"ats": "greenhouse",
-"token": "vardaspace",
-"name": "Varda Space",
 "tier": "newgrad"
 },
 {
@@ -10189,12 +10165,6 @@
 },
 {
 "ats": "workday",
-"token": "alliedsolutions.wd501.myworkdayjobs.com|alliedsolutions|allied_external",
-"name": "Allied Solutions",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "alliedsolutions.wd501.myworkdayjobs.com|alliedsolutions|Allied_External",
 "name": "Allied Solutions",
 "tier": "newgrad"
@@ -10479,6 +10449,12 @@
 "ats": "workday",
 "token": "asuep.wd5.myworkdayjobs.com|asuep|ASUEP",
 "name": "Arizona State University",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "asuep.wd5.myworkdayjobs.com|asuep|skysonginnovations",
+"name": "Skysong Innovations",
 "tier": "newgrad"
 },
 {
@@ -11313,6 +11289,12 @@
 "ats": "workday",
 "token": "chamberlain.wd1.myworkdayjobs.com|chamberlain|Chamberlain_Group",
 "name": "Chamberlain Group",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "chamberlain.wd1.myworkdayjobs.com|chamberlain|Systems_LLC",
+"name": "Systems, LLC",
 "tier": "newgrad"
 },
 {
@@ -12717,6 +12699,12 @@
 "ats": "workday",
 "token": "gresearch.wd103.myworkdayjobs.com|gresearch|G-Research",
 "name": "G-Research",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "greystar.wd1.myworkdayjobs.com|greystar|Campus",
+"name": "Greystar Worldwide",
 "tier": "newgrad"
 },
 {
@@ -14503,12 +14491,6 @@
 },
 {
 "ats": "workday",
-"token": "nvidia.wd5.myworkdayjobs.com|nvidia|nvidiaexternalcareersite",
-"name": "NVIDIA",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
 "token": "nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
 "name": "NVIDIA",
 "tier": "newgrad"
@@ -14799,12 +14781,6 @@
 "ats": "workday",
 "token": "phinia.wd5.myworkdayjobs.com|phinia|PHINIA_Careers",
 "name": "PHINIA",
-"tier": "newgrad"
-},
-{
-"ats": "workday",
-"token": "pierrefabre.wd3.myworkdayjobs.com|pierrefabre|External_Career_Site",
-"name": "Pierre Fabre",
 "tier": "newgrad"
 },
 {
@@ -16471,6 +16447,12 @@
 },
 {
 "ats": "workday",
+"token": "united.wd108.myworkdayjobs.com|united|Direct_Apply",
+"name": "United Airlines",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
 "token": "unitytech.wd1.myworkdayjobs.com|unitytech|Unity",
 "name": "Unity",
 "tier": "newgrad"
@@ -16617,6 +16599,12 @@
 "ats": "workday",
 "token": "vermeer.wd5.myworkdayjobs.com|vermeer|externalcareersite",
 "name": "Vermeer",
+"tier": "newgrad"
+},
+{
+"ats": "workday",
+"token": "vertexeducation.wd1.myworkdayjobs.com|vertexeducation|vertexcareers",
+"name": "Vertex Education",
 "tier": "newgrad"
 },
 {
@@ -31993,6 +31981,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "grafanalabs",
+"name": "Grafana Labs",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "granum",
 "name": "Granum",
 "tier": "broad"
@@ -35037,6 +35031,12 @@
 "ats": "greenhouse",
 "token": "metoxinternationalinc",
 "name": "MetOx International, Inc.",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "metron",
+"name": "Metron",
 "tier": "broad"
 },
 {
@@ -40117,6 +40117,12 @@
 },
 {
 "ats": "greenhouse",
+"token": "speechify",
+"name": "Speechify",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
 "token": "speechmatics",
 "name": "Speechmatics",
 "tier": "broad"
@@ -42309,6 +42315,12 @@
 "ats": "greenhouse",
 "token": "vantagescore",
 "name": "VantageScore",
+"tier": "broad"
+},
+{
+"ats": "greenhouse",
+"token": "vardaspace",
+"name": "Varda Space",
 "tier": "broad"
 },
 {
@@ -68389,12 +68401,6 @@
 },
 {
 "ats": "workday",
-"token": "chamberlain.wd1.myworkdayjobs.com|chamberlain|Systems_LLC",
-"name": "chamberlain",
-"tier": "broad"
-},
-{
-"ats": "workday",
 "token": "championx.wd1.myworkdayjobs.com|championx|ChampionX_External",
 "name": "championx",
 "tier": "broad"
@@ -76795,6 +76801,12 @@
 },
 {
 "ats": "workday",
+"token": "nvidia.wd5.myworkdayjobs.com|nvidia|nvidiaexternalcareersite",
+"name": "NVIDIA",
+"tier": "broad"
+},
+{
+"ats": "workday",
 "token": "nwacc.wd1.myworkdayjobs.com|nwacc|NWACC_External_Career_Site",
 "name": "nwacc",
 "tier": "broad"
@@ -78021,6 +78033,12 @@
 "ats": "workday",
 "token": "picknpay.wd3.myworkdayjobs.com|picknpay|PNP_Careers",
 "name": "picknpay",
+"tier": "broad"
+},
+{
+"ats": "workday",
+"token": "pierrefabre.wd3.myworkdayjobs.com|pierrefabre|External_Career_Site",
+"name": "Pierre Fabre",
 "tier": "broad"
 },
 {
