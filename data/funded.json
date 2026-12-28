@@ -1594,7 +1594,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Asterline",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -2116,7 +2116,7 @@
 ]
 ],
 "checked": "2026-12-12",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Before Health",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -2725,7 +2725,7 @@
 ]
 ],
 "checked": "2026-12-18",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Brookset",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -3586,9 +3586,9 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-08-14",
+"date": "2026-12-28",
 "name": "CodeRabbit",
-"raised": "$143M raised (SEC Form D, Other Technology)",
+"raised": "$53M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
 },
@@ -4341,7 +4341,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "DataNode",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -6242,7 +6242,7 @@
 ]
 ],
 "checked": "2026-12-05",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Fluid",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -6571,6 +6571,21 @@
 "raised": "$132M raised (SEC Form D, Other Technology)",
 "source": "sec",
 "website": ""
+},
+"generalcontext": {
+"boards": [
+[
+"ycjobs",
+"general-context"
+]
+],
+"checked": "2026-12-28",
+"date": "2026-09-15",
+"name": "General Context",
+"raised": "Y Combinator S26",
+"source": "yc",
+"website": "https://generalcontextlabs.com",
+"yc_slug": "general-context"
 },
 "generalcontextlabs": {
 "boards": [
@@ -7539,7 +7554,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "HIRO Industries",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -7987,7 +8002,7 @@
 ]
 ],
 "checked": "2026-12-07",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Infinilearn",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -8364,7 +8379,7 @@
 ]
 ],
 "checked": "2026-12-08",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Jog",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -9300,7 +9315,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Luminary",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -9749,7 +9764,7 @@
 ]
 ],
 "checked": "2026-12-01",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Melso",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -9919,7 +9934,7 @@
 ]
 ],
 "checked": "2026-12-20",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "microsandbox",
 "raised": "Y Combinator X27",
 "source": "yc",
@@ -11859,7 +11874,7 @@
 ]
 ],
 "checked": "2026-12-18",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Pancake",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -12296,7 +12311,7 @@
 ]
 ],
 "checked": "2026-12-18",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Phase Robotics",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -13687,7 +13702,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Render",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -14479,7 +14494,7 @@
 ]
 ],
 "checked": "2026-12-23",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "SESA",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -15573,6 +15588,21 @@
 "source": "sec",
 "website": ""
 },
+"swarmageddon": {
+"boards": [
+[
+"ycjobs",
+"swarmageddon"
+]
+],
+"checked": "2026-12-28",
+"date": "2026-12-15",
+"name": "Swarmageddon",
+"raised": "Y Combinator F26",
+"source": "yc",
+"website": "https://www.swarmageddon.ai",
+"yc_slug": "swarmageddon"
+},
 "swarmdefensetechnologies": {
 "boards": [],
 "checked": "2026-12-19",
@@ -15977,6 +16007,15 @@
 "source": "sec",
 "website": ""
 },
+"testudoglobal": {
+"boards": [],
+"checked": "2026-12-28",
+"date": "2026-12-28",
+"name": "Testudo Global",
+"raised": "$6M raised (SEC Form D, Other Technology)",
+"source": "sec",
+"website": ""
+},
 "theagenticdata": {
 "boards": [
 [
@@ -16213,6 +16252,21 @@
 "source": "yc",
 "website": "https://www.toposlab.com",
 "yc_slug": "topos"
+},
+"torque": {
+"boards": [
+[
+"ycjobs",
+"torque"
+]
+],
+"checked": "2026-12-28",
+"date": "2026-12-28",
+"name": "Torque",
+"raised": "Y Combinator W27",
+"source": "yc",
+"website": "https://trytorque.ai",
+"yc_slug": "torque"
 },
 "torus": {
 "boards": [
@@ -17161,7 +17215,7 @@
 ]
 ],
 "checked": "2026-11-27",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "name": "Vibe Robotics",
 "raised": "Y Combinator W27",
 "source": "yc",
@@ -17951,7 +18005,7 @@
 }
 },
 "meta": {
-"sec_last": "2026-12-27",
-"updated": "2026-12-27"
+"sec_last": "2026-12-28",
+"updated": "2026-12-28"
 }
 }
