@@ -41,6 +41,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BOARDS = ROOT / "data" / "boards.json"
 SIMPLIFY_URL = "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json"
 MAX_EMAIL_JOBS = 150       # full-digest mode (no tracker sheet)
+LIST_SHARE = 0.6           # part of the time budget for reading boards; the rest is for job pages
 MAX_PICKS = 40             # jobs shown in full in the daily email when the sheet holds the rest
 
 
@@ -59,6 +60,21 @@ def merge_boards(boards: list[Board]) -> list[Board]:
         if k not in best or _TIER_RANK.get(b.tier, 9) < _TIER_RANK.get(best[k].tier, 9):
             best[k] = Board(b.ats, b.token, b.name or (best[k].name if k in best else ""), b.tier)
     return list(best.values())
+
+
+def board_key(ats: str, token: str) -> str:
+    return f"{ats}:{token}"
+
+
+def reading_order(boards: list[Board], state: State) -> list[Board]:
+    """Priority boards first, every day; the broad list after them, longest-unread first, so it rotates."""
+    return sorted(boards, key=lambda b: (_TIER_RANK.get(b.tier, 9), state.last_attempt(board_key(b.ats, b.token))))
+
+
+def window_for(board: Board, state: State, now, full: bool) -> int:
+    """Days to read back: far enough to cover the gap since this board (not the whole run) was last read."""
+    last = state.last_read(board_key(board.ats, board.token))
+    return 15 if (full or not last) else min(15, int((now - last).total_seconds() // 86400) + 2)
 
 
 async def simplify_match_ids(client: httpx.AsyncClient) -> set[str]:
@@ -143,22 +159,28 @@ async def run(args) -> None:
         return
     catch_up = state.is_empty()
     full = args.all or catch_up or args.backfill
-    selected = boards                       # once a day, so every board is read every run
+    selected = reading_order(boards, state)
     if args.limit:
         selected = selected[: args.limit]
-    last_run = parse_iso(state.meta.get("last_run"))
-    # Workday only shows "Posted N Days Ago"; read back far enough to cover the gap since the last run.
-    window_days = 15 if (full or not last_run) else min(15, int((now - last_run).total_seconds() // 86400) + 2)
     stats: Counter = Counter()
+
+    # Stop starting new work when the budget ends, so the email and the saved state always happen.
+    start = asyncio.get_running_loop().time()
+    list_deadline = start + args.budget_min * 60 * LIST_SHARE if args.budget_min else None
+    detail_deadline = start + args.budget_min * 60 if args.budget_min else None
 
     async with make_client() as client:
         limits = make_limits(args.concurrency)
         simplify_task = asyncio.create_task(simplify_match_ids(client))
-        lists = await asyncio.gather(*(list_board(client, b, limits, window_days) for b in selected))
+        lists = await asyncio.gather(*(
+            list_board(client, b, limits, window_for(b, state, now, full), deadline=list_deadline) for b in selected))
         names = {(b.ats, b.token): b.name for b in selected if b.name}
 
         candidates: dict[str, Job] = {}
         for job_list in lists:
+            if job_list is None:
+                stats["boards-left-for-next-run"] += 1
+                continue
             stats["boards_with_jobs"] += bool(job_list)
             for job in job_list:
                 stats["jobs_listed"] += 1
@@ -173,8 +195,15 @@ async def run(args) -> None:
                 candidates[job.key] = job
 
         need = [j for j in candidates.values() if j.needs_detail]
-        await asyncio.gather(*(fetch_detail(client, j, limits) for j in need))
+        await asyncio.gather(*(fetch_detail(client, j, limits, detail_deadline) for j in need))
         simplify_ids = await simplify_task
+
+    # A board counts as completely read only if it answered and none of its job pages were missed.
+    missed = {board_key(j.ats, j.board) for j in need if not j.text}
+    for b, job_list in zip(selected, lists):
+        if job_list is not None:
+            k = board_key(b.ats, b.token)
+            state.mark_board(k, now, complete=bool(job_list) and k not in missed)
 
     passed: list[Job] = []
     for job in candidates.values():
@@ -242,7 +271,7 @@ async def run(args) -> None:
     else:
         print("state not saved (dry run, or neither email nor the tracker sheet is set up)")
 
-    print(f"boards checked: {len(selected)} (reading {window_days} days back) in {time.time() - t0:.0f}s")
+    print(f"boards checked: {sum(x is not None for x in lists)} of {len(selected)} in {time.time() - t0:.0f}s")
     if HTTP_STATS:
         print("rate limiting (429 answers / boards given up on), by host group:")
         for k, v in sorted(HTTP_STATS.items(), key=lambda kv: -kv[1])[:15]:
@@ -258,6 +287,7 @@ def main() -> None:
     p.add_argument("--backfill", action="store_true", help="load the last 15 days into the tracker sheet, no email")
     p.add_argument("--dry-run", action="store_true", help="no email, no sheet, no state save")
     p.add_argument("--limit", type=int, default=0, help="only the first N boards (testing)")
+    p.add_argument("--budget-min", type=float, default=0, help="stop starting new requests after this many minutes (0 = no limit)")
     p.add_argument("--concurrency", type=int, default=32)
     args = p.parse_args()
     logging.basicConfig(level=logging.WARNING)
