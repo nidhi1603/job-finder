@@ -322,10 +322,18 @@ def _lane(ats: str, token: str = "") -> str:
     return ats
 
 
+def out_of_time(deadline: float | None) -> bool:
+    """deadline is on the event loop's clock; None means no time budget."""
+    return deadline is not None and asyncio.get_running_loop().time() >= deadline
+
+
 async def list_board(client, board: Board, limits: dict, window_days: int = WORKDAY_MAX_AGE_DAYS,
-                     max_pages: int | None = None) -> list[Job]:
+                     max_pages: int | None = None, deadline: float | None = None) -> list[Job] | None:
+    """All recent jobs on one board, or None if the run's time budget ended before this board's turn."""
     from .bigtech import PAGED_LISTERS
     async with limits[_lane(board.ats, board.token)]:
+        if out_of_time(deadline):
+            return None
         try:
             catch_up = window_days >= WORKDAY_MAX_AGE_DAYS
             pages = max_pages or MAX_PAGES.get(board.ats, DEFAULT_PAGES)[0 if catch_up else 1]
@@ -342,12 +350,14 @@ async def list_board(client, board: Board, limits: dict, window_days: int = WORK
             return []
 
 
-async def fetch_detail(client, job: Job, limits: dict) -> None:
+async def fetch_detail(client, job: Job, limits: dict, deadline: float | None = None) -> None:
     from .bigtech import BIG_DETAILERS
     fn = DETAILERS.get(job.ats) or BIG_DETAILERS.get(job.ats)
     if not fn:
         return
     async with limits[_lane(job.ats, job.board)]:
+        if out_of_time(deadline):
+            return
         try:
             await fn(client, job)
         except Exception as e:

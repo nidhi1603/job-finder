@@ -112,4 +112,6 @@ pytest -q
 - IBM's feed only has a short summary of each job, so its rules and fit score work on less text.
 - TikTok's feed has no posting dates, so the first catch-up includes all its current matching roles.
 - Workday shows "Posted N Days Ago" in its lists. The exact date comes from the job's detail page.
+- A daily run stops starting new work after 110 minutes. Funded, big-company and new-grad boards are read first; the
+  broad list rotates, so on slow days some of its boards wait for a later run.
 - The GitHub scheduler is best-effort, so runs can start late or occasionally be skipped.

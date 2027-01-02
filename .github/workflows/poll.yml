@@ -26,7 +26,7 @@ concurrency:
 jobs:
   poll:
     runs-on: ubuntu-latest
-    timeout-minutes: 150     # a daily run reads every board; a catch-up or backfill reads 15 days back
+    timeout-minutes: 150     # above --budget-min below, which leaves time for the email and the saved state
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,7 +38,7 @@ jobs:
         run: |
           git fetch -q origin state 2>/dev/null && git show FETCH_HEAD:data/seen.json > data/seen.json || echo "no state yet: catch-up run"
       - name: Find and filter new jobs, add them to the tracker, send the daily email
-        run: python -m jobfinder.run ${{ github.event_name == 'schedule' && '--skip-if-ran-today' || '' }} ${{ inputs.all && '--all' || '' }} ${{ inputs.backfill && '--backfill' || '' }}
+        run: python -m jobfinder.run --budget-min 110 ${{ github.event_name == 'schedule' && '--skip-if-ran-today' || '' }} ${{ inputs.all && '--all' || '' }} ${{ inputs.backfill && '--backfill' || '' }}
         env:
           PROFILE_SKILLS: ${{ secrets.PROFILE_SKILLS }}
           EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
